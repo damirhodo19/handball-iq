@@ -102,6 +102,7 @@
     "test:admin-content": "node scripts/test-admin-content-stats.mjs && node scripts/test-admin-localization-render.mjs",
     "test:training-copy": "node scripts/test-training-copy-consistency.mjs",
     "test:croatian-content": "node scripts/test-croatian-content.mjs",
+    "test:goalkeeper-context-copy": "node scripts/test-gk-first-15-hr.mjs",
     "test:localization": "node scripts/test-localization.mjs && node scripts/test-localization-render.mjs"
   },
   "dependencies": {

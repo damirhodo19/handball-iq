@@ -13,6 +13,9 @@ import { createRuntime } from './lib/localization-test-runtime.mjs';
 // the prior commit, including 622 untouched scenarios and preserved decisions.
 // 2026-10-26: 52 approved first-half score corrections and one phase correction.
 // correct-first-half-scores.mjs verifies the exact delta and 640 unchanged rows.
+// 2026-11-04: all 75 goalkeeper second answers revised in HR/EN/DE.
+// test-gk-first-15-hr.mjs verifies exactly 450 changed text fields against
+// 64e520c, unchanged scoring/metadata and the 617 untouched scenarios.
 const fixtures = JSON.parse(readFileSync(new URL('./fixtures/croatian-content-invariants.json', import.meta.url)));
 const omitCroatian = value => Array.isArray(value) ? value.map(omitCroatian)
   : value && typeof value === 'object' ? Object.fromEntries(Object.entries(value)

@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
+import { revisions, english, german } from './gk-first-15-hr-revisions.mjs';
+import { remaining } from './gk-remaining-60-revisions.mjs';
 
 const file = 'content/scenario-bank/scenarios.json';
 const baseline = JSON.parse(execFileSync('git', ['show', '1de0687bb0d5f9f106c82ba8db37774033d125c9:' + file], { maxBuffer: 20 * 1024 * 1024 }));
@@ -37,6 +39,20 @@ if (process.argv.includes('--apply')) {
   fixtures[file] = createHash('sha256').update(JSON.stringify(omitHr(expected))).digest('hex');
   writeFileSync(fixturePath, JSON.stringify(fixtures, null, 2) + '\n');
 } else {
-  assert.deepEqual(current, expected, 'Only the reviewed 52 score corrections and one phase correction are permitted');
+  // Later reviewed goalkeeper copy revision; preserve the original migration.
+  for (let i = 0; i < 15; i++) {
+    const row = expected.find(s => s.id === `scn_bank_${1061 + i}`);
+    for (const [lang, entries] of Object.entries({ hr: revisions, en: english, de: german })) {
+      [row.answers[1].text[lang], row.answers[1].feedback[lang]] = entries[i];
+    }
+  }
+  for (const [id, texts, feedbacks] of remaining) {
+    const row = expected.find(s => s.id === `scn_bank_${id}`);
+    ['hr', 'en', 'de'].forEach((lang, i) => {
+      row.answers[1].text[lang] = texts[i];
+      row.answers[1].feedback[lang] = ({ hr: 'Dobro: ', en: 'Good: ', de: 'Gut: ' }[lang]) + feedbacks[i];
+    });
+  }
+  assert.deepEqual(current, expected, 'Only the reviewed score, phase and goalkeeper text corrections are permitted');
 }
-console.log('PASS: 52 score corrections, 156 localized situations, 640 unchanged scenarios; all IDs, minutes and goal differences preserved');
+console.log('PASS: 52 score corrections and the explicitly reviewed goalkeeper copy; all IDs, minutes and goal differences preserved');

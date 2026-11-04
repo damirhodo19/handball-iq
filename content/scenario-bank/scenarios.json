@@ -59116,15 +59116,15 @@
       },
       {
         "text": {
-          "en": "Reduce the lateral move if the block recovers and clearly closes one side",
-          "hr": "Smanji bočni pomak ako se blok vrati i jasno zatvori jednu stranu",
-          "de": "Die seitliche Bewegung verkürzen, wenn der Block zurückkommt und eine Seite klar schließt"
+          "en": "Move onto the new shot line and stay ready for either corner",
+          "hr": "Pomakni se prema novoj liniji šuta i ostani spreman za oba kuta",
+          "de": "Auf die neue Wurflinie verschieben und für beide Ecken bereit bleiben"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — a recovered block changes how much of the goal you must cover.",
-          "hr": "Dobro: postavljeni blok mijenja dio gola koji moraš pokriti.",
-          "de": "Gut — ein wiederhergestellter Block verändert den von dir zu deckenden Torraum."
+          "en": "Good: you follow the ball without guessing a corner, but the answer does not include stopping before release.",
+          "hr": "Dobro: pratiš loptu bez pogađanja kuta, ali odgovor ne navodi zaustavljanje prije izbačaja.",
+          "de": "Gut: Du folgst dem Ball, ohne eine Ecke zu erraten. Das Anhalten vor dem Abwurf fehlt jedoch in der Antwort."
         }
       },
       {
@@ -59217,15 +59217,15 @@
       },
       {
         "text": {
-          "en": "Stay neutral if the defender does not confirm or loses the block position",
-          "hr": "Ostani neutralan ako branič ne potvrdi poziv ili izgubi položaj za blok",
-          "de": "Neutral bleiben, wenn der Verteidiger nicht bestätigt oder seine Blockposition verliert"
+          "en": "Track the ball and prepare to defend the side left open by the block, without confirming the call",
+          "hr": "Prati loptu i pripremi obranu strane koju branič ne zatvara, bez potvrde poziva",
+          "de": "Den Ball verfolgen und die vom Block freigelassene Seite vorbereiten, ohne den Ruf zu bestätigen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — without a reliable block you must protect the whole goal.",
-          "hr": "Dobro: bez pouzdanog bloka moraš čuvati cijeli gol.",
-          "de": "Gut — ohne verlässlichen Block musst du das ganze Tor schützen."
+          "en": "Good: you use the established block, but without confirming the agreement a misunderstanding remains possible.",
+          "hr": "Dobro: koristiš postavljeni blok, ali bez potvrde dogovora ostaje moguć nesporazum.",
+          "de": "Gut: Du nutzt den stehenden Block. Ohne Bestätigung der Absprache bleibt jedoch ein Missverständnis möglich."
         }
       },
       {
@@ -59319,15 +59319,15 @@
       },
       {
         "text": {
-          "en": "Hold the original position if the wing stops drifting inward",
-          "hr": "Zadrži početni položaj ako krilo prestane ulaziti prema sredini",
-          "de": "Die Ausgangsposition halten, wenn der Außen nicht weiter zur Mitte driftet"
+          "en": "Watch the throwing arm and keep your balance beside the near post",
+          "hr": "Prati šuterovu ruku i zadrži ravnotežu uz bližu vratnicu",
+          "de": "Den Wurfarm beobachten und neben dem kurzen Pfosten im Gleichgewicht bleiben"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — no further angle change means no further adjustment.",
-          "hr": "Dobro: bez nove promjene kuta nema potrebe za novim pomakom.",
-          "de": "Gut — ohne weitere Winkeländerung ist keine weitere Anpassung nötig."
+          "en": "Good: you remain ready to react, but do not adjust your position as the shooting angle widens.",
+          "hr": "Dobro: ostaješ spreman za reakciju, ali ne prilagođavaš položaj širenju kuta.",
+          "de": "Gut: Du bleibst reaktionsbereit, passt deine Position aber nicht an den größer werdenden Wurfwinkel an."
         }
       },
       {
@@ -59421,15 +59421,15 @@
       },
       {
         "text": {
-          "en": "Hold your depth if the defender stops the turn and forces a pass",
-          "hr": "Zadrži dubinu ako branič zaustavi okret i natjera pivota na dodavanje",
-          "de": "Die Tiefe halten, wenn der Verteidiger die Drehung stoppt und einen Pass erzwingt"
+          "en": "Face the ball and wait for the release at your current distance from the goal",
+          "hr": "Postavi se prema lopti i pričekaj izbačaj na sadašnjoj udaljenosti od gola",
+          "de": "Zum Ball ausrichten und in der bisherigen Entfernung zum Tor auf den Abwurf warten"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — do not advance when the shot is no longer available.",
-          "hr": "Dobro: ne izlazi kada šut više nije moguć.",
-          "de": "Gut — nicht vorrücken, wenn kein Wurf mehr möglich ist."
+          "en": "Good: you remain balanced, but miss the opportunity to narrow the angle further.",
+          "hr": "Dobro: ostaješ u ravnoteži, ali ne koristiš priliku za dodatno smanjenje kuta.",
+          "de": "Gut: Du bleibst im Gleichgewicht, nutzt aber die Möglichkeit zur weiteren Winkelverkürzung nicht."
         }
       },
       {
@@ -59522,15 +59522,15 @@
       },
       {
         "text": {
-          "en": "Stay deeper if the attacker keeps the ball close enough to shoot immediately",
-          "hr": "Ostani dublje ako napadač drži loptu dovoljno blizu za trenutačni šut",
-          "de": "Tiefer bleiben, wenn der Angreifer den Ball sofort wurfbereit führt"
+          "en": "Take a short step forward and immediately settle into a balanced stance facing the attacker",
+          "hr": "Izađi kratkim korakom i odmah zauzmi stabilan stav prema napadaču",
+          "de": "Einen kurzen Schritt nach vorn machen und sofort einen stabilen Stand zum Angreifer einnehmen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — there is no safe advancing window in that case.",
-          "hr": "Dobro: u tom slučaju nema sigurnog trenutka za izlazak.",
-          "de": "Gut — dann gibt es kein sicheres Zeitfenster zum Vorrücken."
+          "en": "Good: you narrow the angle without losing balance, but use less of the time when the attacker cannot shoot.",
+          "hr": "Dobro: smanjuješ kut bez gubitka ravnoteže, ali koristiš manji dio vremena dok napadač ne može pucati.",
+          "de": "Gut: Du verkürzt den Winkel ohne Gleichgewichtsverlust, nutzt aber weniger von der Zeit, in der der Angreifer nicht werfen kann."
         }
       },
       {
@@ -59623,15 +59623,15 @@
       },
       {
         "text": {
-          "en": "Remain fully neutral if the shooter clearly changes the starting routine",
-          "hr": "Ostani potpuno neutralan ako izvođač jasno promijeni početnu rutinu",
-          "de": "Vollständig neutral bleiben, wenn der Schütze seine Ausgangsroutine klar verändert"
+          "en": "Ignore the previous two throws and prepare to react only to the current release",
+          "hr": "Zanemari prethodna dva bacanja i pripremi reakciju samo prema sadašnjem izbačaju",
+          "de": "Die beiden vorherigen Würfe ausblenden und nur auf den aktuellen Abwurf reagieren"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — a changed routine reduces the value of the old pattern.",
-          "hr": "Dobro: promijenjena rutina smanjuje vrijednost starog obrasca.",
-          "de": "Gut — eine veränderte Routine mindert den Wert des alten Musters."
+          "en": "Good: you do not guess the direction early, but discard the previous throws as additional information.",
+          "hr": "Dobro: ne pogađaš smjer unaprijed, ali odbacuješ prethodna bacanja kao dodatnu informaciju.",
+          "de": "Gut: Du legst dich nicht früh auf eine Richtung fest, verwirfst aber die vorherigen Würfe als zusätzliche Information."
         }
       },
       {
@@ -59726,15 +59726,15 @@
       },
       {
         "text": {
-          "en": "Stay neutral if confirmation does not come before take-off",
-          "hr": "Ostani neutralan ako potvrda ne stigne prije skoka",
-          "de": "Neutral bleiben, wenn vor dem Absprung keine Bestätigung kommt"
+          "en": "Stay aligned with the ball without relying on the unconfirmed block",
+          "hr": "Ostani postavljen prema lopti bez oslanjanja na nepotvrđen blok",
+          "de": "Zum Ball ausgerichtet bleiben, ohne sich auf den unbestätigten Block zu verlassen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — an unconfirmed block cannot be treated as secure.",
-          "hr": "Dobro: nepotvrđen blok ne može se smatrati sigurnim.",
-          "de": "Gut — ein unbestätigter Block ist nicht verlässlich."
+          "en": "Good: you do not leave part of the goal covered only by an assumption, but miss the chance to establish the agreement with a call.",
+          "hr": "Dobro: ne ostavljaš dio gola oslonjen na pretpostavku, ali propuštaš pozivom uspostaviti dogovor.",
+          "de": "Gut: Du überlässt keinen Teil des Tores einer bloßen Annahme, nutzt aber den Ruf zur Klärung der Absprache nicht."
         }
       },
       {
@@ -59828,15 +59828,15 @@
       },
       {
         "text": {
-          "en": "Repeat the call until the defender confirms contact",
-          "hr": "Ponavljaj poziv dok branič ne potvrdi kontakt",
-          "de": "Den Ruf wiederholen, bis der Verteidiger den Kontakt bestätigt"
+          "en": "Call out the free pivot and watch whether a defender takes responsibility",
+          "hr": "Glasno upozori na slobodnog pivota i prati preuzima li ga netko",
+          "de": "Laut auf den freien Kreisläufer hinweisen und beobachten, ob ihn jemand übernimmt"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — confirmation completes the handover.",
-          "hr": "Dobro: potvrda dovršava predaju.",
-          "de": "Gut — die Bestätigung vollendet die Übergabe."
+          "en": "Good: you identify the danger, but do not name the defender who should take the pivot.",
+          "hr": "Dobro: upozoravaš na opasnost, ali ne imenuješ braniča koji treba preuzeti pivota.",
+          "de": "Gut: Du benennst die Gefahr, aber nicht den Verteidiger, der den Kreisläufer übernehmen soll."
         }
       },
       {
@@ -59929,15 +59929,15 @@
       },
       {
         "text": {
-          "en": "Keep the ball if a central defender closes that lane before release",
-          "hr": "Zadrži loptu ako središnji branič zatvori taj koridor prije izbačaja",
-          "de": "Den Ball halten, wenn ein zentraler Verteidiger die Spur vor dem Abwurf schließt"
+          "en": "Pass to the wing’s hands on their current running line, away from the sideline",
+          "hr": "Dodaj krilu u ruke na njegovu sadašnju putanju, dalje od uzdužne linije",
+          "de": "Dem Außen auf seiner aktuellen Laufbahn in die Hände passen, weg von der Seitenlinie"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — do not force a pass into a lane that is no longer open.",
-          "hr": "Dobro: ne forsiraj dodavanje u koridor koji više nije slobodan.",
-          "de": "Gut — keinen Pass in eine inzwischen geschlossene Spur erzwingen."
+          "en": "Good: you avoid the defender by the sideline, but a pass ahead of the wing would better preserve their speed.",
+          "hr": "Dobro: izbjegavaš braniča uz liniju, ali dodavanje ispred krila bolje bi sačuvalo njegovu brzinu.",
+          "de": "Gut: Du vermeidest den Verteidiger an der Seitenlinie. Ein Pass vor den Außen würde sein Tempo jedoch besser erhalten."
         }
       },
       {
@@ -60031,15 +60031,15 @@
       },
       {
         "text": {
-          "en": "Repeat the defensive call if a teammate does not confirm it",
-          "hr": "Ponovi obrambeni poziv ako ga suigrač ne potvrdi",
-          "de": "Den Abwehrruf wiederholen, wenn ein Mitspieler ihn nicht bestätigt"
+          "en": "Position yourself relative to the ball and watch the final attack begin without calling the block",
+          "hr": "Postavi se prema lopti i prati početak završne akcije bez poziva za blok",
+          "de": "Zum Ball positionieren und den Beginn des letzten Angriffs verfolgen, ohne den Block anzusagen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — the defensive agreement must be confirmed before the shot.",
-          "hr": "Dobro: obrambeni dogovor mora biti potvrđen prije šuta.",
-          "de": "Gut — die Abwehrabsprache muss vor dem Wurf bestätigt sein."
+          "en": "Good: you follow the attack, but the defence is still waiting for the block agreement.",
+          "hr": "Dobro: pratiš napad, ali obrana i dalje čeka dogovor o bloku.",
+          "de": "Gut: Du verfolgst den Angriff, aber die Abwehr wartet weiterhin auf die Blockabsprache."
         }
       },
       {
@@ -60133,15 +60133,15 @@
       },
       {
         "text": {
-          "en": "Stay central if the block shifts and restores the view by itself",
-          "hr": "Ostani u sredini ako se blok pomakne i sam ti vrati pogled na loptu",
-          "de": "Zentral bleiben, wenn der Block die Sicht selbst wieder freigibt"
+          "en": "Watch where the ball should emerge beside the block’s shoulder and keep your balance",
+          "hr": "Prati mjesto na kojem se lopta treba pojaviti uz rame bloka i zadrži ravnotežu",
+          "de": "Die Stelle beobachten, an der der Ball neben der Schulter des Blocks auftauchen soll, und im Gleichgewicht bleiben"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — no extra movement is needed once the ball is visible.",
-          "hr": "Dobro: nema potrebe za dodatnim pomakom kada ponovno vidiš loptu.",
-          "de": "Gut — sobald der Ball sichtbar ist, ist keine weitere Bewegung nötig."
+          "en": "Good: you stay ready, but see the release later than with a small positional adjustment.",
+          "hr": "Dobro: ostaješ spreman, ali kasnije vidiš izbačaj nego uz malu prilagodbu položaja.",
+          "de": "Gut: Du bleibst bereit, siehst den Abwurf aber später als mit einer kleinen Positionsanpassung."
         }
       },
       {
@@ -60235,15 +60235,15 @@
       },
       {
         "text": {
-          "en": "Return the hands higher if the shooter raises the arm before release",
-          "hr": "Vrati ruke više ako šuter podigne ruku prije izbačaja",
-          "de": "Die Hände wieder anheben, wenn der Werfer den Arm vor dem Abwurf hebt"
+          "en": "Keep your balanced starting stance and track the ball without changing your hand height",
+          "hr": "Zadrži uravnotežen početni stav i prati loptu bez promjene visine ruku",
+          "de": "Den stabilen Ausgangsstand halten und den Ball ohne Änderung der Handhöhe verfolgen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — follow the actual release point.",
-          "hr": "Dobro: prati stvarnu točku izbačaja.",
-          "de": "Gut — dem tatsächlichen Abwurfpunkt folgen."
+          "en": "Good: you stay ready in either direction, but do not adapt your hands to the lower release point.",
+          "hr": "Dobro: ostaješ spreman za oba smjera, ali ruke ne prilagođavaš nižoj točki izbačaja.",
+          "de": "Gut: Du bleibst in beide Richtungen bereit, passt die Hände aber nicht an den tieferen Abwurfpunkt an."
         }
       },
       {
@@ -60337,15 +60337,15 @@
       },
       {
         "text": {
-          "hr": "Ponovno se postavi prema lopti ako šuter umjesto šuta doda suigraču",
-          "en": "Reset toward the ball if the shooter passes to a teammate instead of shooting",
-          "de": "Neu zum Ball ausrichten, wenn der Werfer statt des Wurfs zu einem Mitspieler passt"
+          "hr": "Zadrži ravnotežu i reagiraj kada lopta napusti šuterovu ruku",
+          "en": "Keep your balance and react when the ball leaves the throwing hand",
+          "de": "Im Gleichgewicht bleiben und reagieren, sobald der Ball die Wurfhand verlässt"
         },
         "quality": "good",
         "feedback": {
-          "hr": "Dobro: stvarno dodavanje mijenja igrača koji može pucati.",
-          "en": "Good: an actual pass changes the player who can shoot.",
-          "de": "Gut: Ein tatsächlicher Pass ändert den möglichen Werfer."
+          "hr": "Dobro: ne reagiraš prerano na skok, ali ne koristiš ubrzanje ruke kao raniji znak izbačaja.",
+          "en": "Good: you do not react too early to the jump, but do not use arm acceleration as an earlier release cue.",
+          "de": "Gut: Du reagierst nicht zu früh auf den Sprung, nutzt die Armbeschleunigung aber nicht als früheres Abwurfsignal."
         }
       },
       {
@@ -60439,15 +60439,15 @@
       },
       {
         "text": {
-          "en": "Shift to the second player as soon as he actually receives the ball",
-          "hr": "Pomakni se prema drugom igraču čim stvarno primi loptu",
-          "de": "Zum zweiten Spieler verschieben, sobald er den Ball tatsächlich erhält"
+          "en": "Stay balanced facing the centre back and watch whether they still have the ball",
+          "hr": "Ostani u stabilnom stavu prema srednjem vanjskom i prati drži li još loptu",
+          "de": "Stabil zum Rückraum Mitte ausgerichtet bleiben und beobachten, ob er noch den Ball hat"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — the ball threat has then changed.",
-          "hr": "Dobro: tada se prijetnja loptom promijenila.",
-          "de": "Gut — dann hat sich die Ballgefahr verändert."
+          "en": "Good: you follow the current threat, but the answer does not include adjusting after the actual handover.",
+          "hr": "Dobro: pratiš trenutačnu prijetnju, ali odgovor ne navodi prilagodbu nakon stvarne predaje.",
+          "de": "Gut: Du verfolgst die aktuelle Gefahr. Die Anpassung nach der tatsächlichen Übergabe fehlt jedoch in der Antwort."
         }
       },
       {
@@ -60540,15 +60540,15 @@
       },
       {
         "text": {
-          "en": "Reduce the expected power only if the shooter loses body balance",
-          "hr": "Očekuj slabiji šut samo ako šuter izgubi ravnotežu tijela",
-          "de": "Nur bei verlorenem Körpergleichgewicht mit weniger Wurfkraft rechnen"
+          "en": "Stay aligned with the ball and wait for the actual release",
+          "hr": "Zadrži položaj prema lopti i pričekaj stvarni izbačaj",
+          "de": "Zum Ball ausgerichtet bleiben und auf den tatsächlichen Abwurf warten"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — actual balance matters more than the chosen foot.",
-          "hr": "Dobro: stvarna ravnoteža važnija je od odabrane noge.",
-          "de": "Gut — das tatsächliche Gleichgewicht ist wichtiger als der Absprungfuß."
+          "en": "Good: you do not dismiss the threat because of the unusual foot, but do not explicitly assess body and ball control.",
+          "hr": "Dobro: ne zanemaruješ prijetnju zbog neuobičajene noge, ali ne procjenjuješ izričito kontrolu tijela i lopte.",
+          "de": "Gut: Du unterschätzt die Gefahr nicht wegen des ungewöhnlichen Fußes, beurteilst Körperkontrolle und Ballkontrolle aber nicht ausdrücklich."
         }
       },
       {
@@ -60642,15 +60642,15 @@
       },
       {
         "text": {
-          "en": "Step forward only if the receiver starts a controlled drive into shooting range",
-          "hr": "Izađi samo ako primatelj započne kontroliran prodor u domet šuta",
-          "de": "Nur vorrücken, wenn der Empfänger kontrolliert in Wurfdistanz zieht"
+          "en": "Watch the receiver’s arm and hold your current position",
+          "hr": "Prati ruku primatelja i zadrži postojeći položaj",
+          "de": "Den Arm des Empfängers beobachten und die aktuelle Position halten"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — the new action then changes the angle and distance.",
-          "hr": "Dobro: nova radnja tada mijenja kut i udaljenost.",
-          "de": "Gut — die neue Aktion verändert dann Winkel und Distanz."
+          "en": "Good: You track the shooting preparation, but do not check alignment with the new ball line.",
+          "hr": "Dobro: Pratiš pripremu šuta, ali ne provjeravaš odgovara li položaj novoj liniji lopte.",
+          "de": "Gut: Du verfolgst die Wurfvorbereitung, prüfst aber nicht die Ausrichtung zur neuen Balllinie."
         }
       },
       {
@@ -60744,15 +60744,15 @@
       },
       {
         "text": {
-          "en": "Catch the ball only if its speed and height make control safe",
-          "hr": "Hvataj loptu samo ako brzina i visina dopuštaju siguran prijem",
-          "de": "Den Ball nur fangen, wenn Tempo und Höhe eine sichere Kontrolle erlauben"
+          "en": "Stop the visible ball with a short hand movement",
+          "hr": "Zaustavi vidljivu loptu kratkim pokretom ruke",
+          "de": "Den sichtbaren Ball mit einer kurzen Handbewegung abwehren"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — control is valuable when it is realistic.",
-          "hr": "Dobro: kontrola je vrijedna kada je izvediva.",
-          "de": "Gut — Ballkontrolle ist wertvoll, wenn sie realistisch ist."
+          "en": "Good: The movement is short, but the leg or torso may be closer for some trajectories.",
+          "hr": "Dobro: Pokret je kratak, ali za neke putanje noga ili trup mogu biti bliži lopti.",
+          "de": "Gut: Die Bewegung ist kurz, doch je nach Flugbahn können Bein oder Rumpf näher sein."
         }
       },
       {
@@ -60846,15 +60846,15 @@
       },
       {
         "text": {
-          "en": "Catch the ball only if control becomes safe at the final moment",
-          "hr": "Hvataj loptu samo ako u završnom trenutku siguran prijem postane moguć",
-          "de": "Den Ball nur fangen, wenn im letzten Moment sichere Kontrolle möglich wird"
+          "en": "Deflect the ball firmly outside a post without choosing the rebound side",
+          "hr": "Čvrsto odbij loptu izvan vratnice, bez odabira strane odbijanja",
+          "de": "Den Ball fest neben einen Pfosten abwehren, ohne die Abprallseite auszuwählen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — possession is best when it does not increase risk.",
-          "hr": "Dobro: posjed je najbolji kada ne povećava rizik.",
-          "de": "Gut — Ballbesitz ist ideal, wenn er das Risiko nicht erhöht."
+          "en": "Good: You remove the immediate danger, but a directed deflection gives better rebound control.",
+          "hr": "Dobro: Uklanjaš neposrednu opasnost, ali ciljano odbijanje daje bolju kontrolu sljedeće lopte.",
+          "de": "Gut: Du beseitigst die direkte Gefahr, eine gezielte Abwehr kontrolliert den Abpraller jedoch besser."
         }
       },
       {
@@ -60948,15 +60948,15 @@
       },
       {
         "text": {
-          "en": "Let the ball go wide if its path is clearly outside the goal",
-          "hr": "Pusti loptu ako je njezina putanja jasno izvan gola",
-          "de": "Den Ball passieren lassen, wenn er eindeutig am Tor vorbeigeht"
+          "en": "Save from a balanced stance and immediately track the rebound",
+          "hr": "Obrani šut u ravnoteži i odmah prati odbijenu loptu",
+          "de": "Aus stabilem Stand abwehren und sofort den Abpraller verfolgen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — do not turn a harmless shot into an uncontrolled rebound.",
-          "hr": "Dobro: ne pretvaraj bezopasan šut u nekontroliranu odbijenu loptu.",
-          "de": "Gut — aus einem harmlosen Fehlwurf keinen unkontrollierten Abpraller machen."
+          "en": "Good: You remain ready, but secure possession or a controlled deflection protects the lead better.",
+          "hr": "Dobro: Ostaješ spreman, ali osigurana lopta ili kontrolirano odbijanje bolje štite vodstvo.",
+          "de": "Gut: Du bleibst bereit, gesicherter Ballbesitz oder eine kontrollierte Abwehr schützt die Führung aber besser."
         }
       },
       {
@@ -61050,15 +61050,15 @@
       },
       {
         "text": {
-          "en": "Return to the centre if the wall closes that window before the whistle",
-          "hr": "Vrati se u sredinu ako blok zatvori taj otvor prije zvižduka",
-          "de": "Zur Mitte zurückkehren, wenn der Block das Fenster vor dem Pfiff schließt"
+          "en": "Find sight through the right gap without adjusting your feet",
+          "hr": "Pronađi pogled kroz desni otvor bez prilagodbe položaja stopala",
+          "de": "Durch die rechte Lücke Sicht suchen, ohne die Fußposition anzupassen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — your position should follow the final wall shape.",
-          "hr": "Dobro: položaj treba pratiti konačan oblik bloka.",
-          "de": "Gut — deine Position soll der endgültigen Blockform folgen."
+          "en": "Good: You see the ball, but your saving position is not fully aligned with the gap.",
+          "hr": "Dobro: Vidiš loptu, ali položaj za obranu nije potpuno usklađen s otvorom.",
+          "de": "Gut: Du siehst den Ball, deine Abwehrposition ist aber nicht vollständig auf die Lücke abgestimmt."
         }
       },
       {
@@ -61153,15 +61153,15 @@
       },
       {
         "text": {
-          "en": "Expect less power only if the shooter loses the ball path or landing balance",
-          "hr": "Očekuj slabiji šut samo ako šuter izgubi putanju lopte ili ravnotežu pri doskoku",
-          "de": "Nur bei verlorener Ballführung oder Landebalance mit weniger Kraft rechnen"
+          "en": "Stay ready and track the ball above the shoulder",
+          "hr": "Zadrži spremnost i prati loptu iznad ramena",
+          "de": "Bereit bleiben und den Ball über der Schulter verfolgen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — visible loss of control changes the shot quality.",
-          "hr": "Dobro: vidljiv gubitak kontrole mijenja kvalitetu šuta.",
-          "de": "Gut — sichtbarer Kontrollverlust verändert die Wurfqualität."
+          "en": "Good: You do not dismiss the shot because of contact, but torso control also matters.",
+          "hr": "Dobro: Ne zanemaruješ šut zbog kontakta, ali treba pratiti i kontrolu trupa.",
+          "de": "Gut: Du unterschätzt den Wurf trotz Kontakt nicht, musst aber auch die Rumpfkontrolle beachten."
         }
       },
       {
@@ -61255,15 +61255,15 @@
       },
       {
         "text": {
-          "en": "Shift immediately when the left back visibly receives the ball",
-          "hr": "Pomakni se odmah kada lijevi vanjski vidljivo primi loptu",
-          "de": "Sofort verschieben, wenn der linke Rückraum den Ball sichtbar erhält"
+          "en": "Watch the ball with the centre back, but delay lateral adjustment until the shot starts",
+          "hr": "Prati loptu kod srednjeg vanjskog, ali odgodi bočnu prilagodbu do početka šuta",
+          "de": "Den Ball bei Rückraum Mitte beobachten, die seitliche Anpassung aber bis zum Wurfbeginn verzögern"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — then the shooting threat changes.",
-          "hr": "Dobro: tada se prijetnja šuta mijenja.",
-          "de": "Gut — dann wechselt die Wurfgefahr."
+          "en": "Good: You identify the real shooter, but late positioning reduces preparation time.",
+          "hr": "Dobro: Prepoznaješ pravog šutera, ali kasnije postavljanje skraćuje pripremu.",
+          "de": "Gut: Du erkennst den richtigen Werfer, spätes Positionieren verkürzt jedoch die Vorbereitung."
         }
       },
       {
@@ -61356,15 +61356,15 @@
       },
       {
         "text": {
-          "en": "Use the old pattern more strongly if the shooter returns to the usual straight approach",
-          "hr": "Jače koristi staru naviku ako se šuter vrati uobičajenom ravnom prilazu",
-          "de": "Das alte Muster stärker nutzen, wenn der Werfer zum gewohnten geraden Anlauf zurückkehrt"
+          "en": "Align with the current ball and disregard previous attempts",
+          "hr": "Postavi se prema sadašnjoj lopti i zanemari prethodne pokušaje",
+          "de": "Zum aktuellen Ball ausrichten und frühere Versuche ausblenden"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — the old context would then be present again.",
-          "hr": "Dobro: tada bi se vratio i stari kontekst.",
-          "de": "Gut — dann wäre der alte Kontext wieder vorhanden."
+          "en": "Good: The current approach takes priority, but previous information can remain a secondary aid.",
+          "hr": "Dobro: Sadašnji prilaz ima prednost, ali prethodne informacije mogu ostati dodatni oslonac.",
+          "de": "Gut: Der aktuelle Anlauf hat Vorrang, frühere Informationen können aber ergänzend helfen."
         }
       },
       {
@@ -61458,15 +61458,15 @@
       },
       {
         "text": {
-          "en": "Raise the hands again if the ball moves above the shoulder before release",
-          "hr": "Ponovno podigni ruke ako lopta prije izbačaja prijeđe iznad ramena",
-          "de": "Die Hände wieder heben, wenn der Ball vor dem Abwurf über die Schulter steigt"
+          "en": "Keep your torso stable and your hands at their starting height",
+          "hr": "Zadrži stabilan trup i početnu visinu ruku",
+          "de": "Den Rumpf stabil und die Hände auf Ausgangshöhe halten"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — follow the actual release height.",
-          "hr": "Dobro: prati stvarnu visinu izbačaja.",
-          "de": "Gut — der tatsächlichen Abwurfhöhe folgen."
+          "en": "Good: You remain balanced, but do not adapt hand height to the lower release.",
+          "hr": "Dobro: Ostaješ uravnotežen, ali visinu ruku ne prilagođavaš nižoj točki izbačaja.",
+          "de": "Gut: Du bleibst im Gleichgewicht, passt die Hände aber nicht an den tieferen Abwurf an."
         }
       },
       {
@@ -61559,15 +61559,15 @@
       },
       {
         "text": {
-          "hr": "Prilagodi dubinu ako krilo tijekom leta ipak približi točku izbačaja, ali zadrži ravnotežu prije šuta",
-          "en": "Adjust depth if the wing does bring the release point closer during flight, while retaining balance before the shot",
-          "de": "Die Tiefe anpassen, falls der Außen den Abwurfpunkt im Flug doch näher bringt, dabei vor dem Wurf im Gleichgewicht bleiben"
+          "hr": "Zadrži uobičajenu dubinu bez dodatnog istrčavanja",
+          "en": "Keep your usual depth without advancing further",
+          "de": "Die gewohnte Tiefe ohne weiteres Herauslaufen halten"
         },
         "quality": "good",
         "feedback": {
-          "hr": "Dobro ako se udaljenost stvarno promijeni; u opisu odraz ostavlja šutera dalje od gola.",
-          "en": "Good if the distance actually changes; the described take-off leaves the shooter farther from goal.",
-          "de": "Gut bei tatsächlich veränderter Distanz; der beschriebene Absprung lässt den Werfer weiter vom Tor entfernt."
+          "hr": "Dobro: Izbjegavaš pretjeran izlazak, ali ne koristiš potpuno veću udaljenost šuta.",
+          "en": "Good: You avoid overcommitting forward, but do not fully use the greater shooting distance.",
+          "de": "Gut: Du vermeidest zu weites Herauslaufen, nutzt die größere Wurfentfernung aber nicht vollständig."
         }
       },
       {
@@ -61661,15 +61661,15 @@
       },
       {
         "text": {
-          "en": "Step back only if the ball clearly moves into a lob release",
-          "hr": "Korakni natrag samo ako lopta jasno prelazi u izbačaj za lob",
-          "de": "Nur zurücktreten, wenn der Ball klar in eine Heberbewegung geht"
+          "en": "Stay upright and watch the ball without adjusting to its movement",
+          "hr": "Zadrži uspravan stav i pogled na lopti bez prilagodbe njezinu pomicanju",
+          "de": "Aufrecht bleiben und den Ball beobachten, ohne seiner Bewegung die Position anzupassen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — then the lob is confirmed.",
-          "hr": "Dobro: tada je lob potvrđen.",
-          "de": "Gut — dann ist der Heber bestätigt."
+          "en": "Good: You avoid opening the goal by dropping early, but positioning must follow the ball.",
+          "hr": "Dobro: Ne otvaraš gol preranim spuštanjem, ali položaj mora pratiti loptu.",
+          "de": "Gut: Du öffnest das Tor nicht durch frühes Absenken, die Position muss aber dem Ball folgen."
         }
       },
       {
@@ -61762,15 +61762,15 @@
       },
       {
         "text": {
-          "en": "Adjust inward only if the wing changes the angle",
-          "hr": "Pomakni se prema sredini samo ako krilo promijeni kut",
-          "de": "Nur nach innen anpassen, wenn der Außen den Winkel verändert"
+          "en": "Keep a stable torso near the near post without checking foot placement",
+          "hr": "Zadrži stabilan trup uz bližu vratnicu bez provjere položaja stopala",
+          "de": "Den Rumpf am kurzen Pfosten stabil halten, ohne die Fußposition zu prüfen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — movement follows a real angle change.",
-          "hr": "Dobro: pomak prati stvarnu promjenu kuta.",
-          "de": "Gut — Bewegung folgt einer echten Winkeländerung."
+          "en": "Good: Balance helps, but near-post coverage starts with foot placement.",
+          "hr": "Dobro: Ravnoteža je korisna, ali zatvaranje bliže vratnice počinje položajem stopala.",
+          "de": "Gut: Gleichgewicht hilft, die Abdeckung des kurzen Pfostens beginnt aber bei den Füßen."
         }
       },
       {
@@ -61863,15 +61863,15 @@
       },
       {
         "text": {
-          "en": "Stay compact if the torso closes again before release",
-          "hr": "Ostani kompaktan ako se trup ponovno zatvori prije izbačaja",
-          "de": "Kompakt bleiben, wenn sich der Oberkörper vor dem Abwurf wieder schließt"
+          "en": "Reach toward the confirmed far corner without pushing off the foot",
+          "hr": "Ispruži ruku prema potvrđenom daljem kutu bez odraza nogom",
+          "de": "Zur bestätigten langen Ecke greifen, ohne sich mit dem Fuß abzudrücken"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — the far-corner signal has disappeared.",
-          "hr": "Dobro: signal za dalji kut nestao je.",
-          "de": "Gut — das Signal für die lange Ecke ist verschwunden."
+          "en": "Good: You follow the correct corner, but without a push-off your reach is shorter.",
+          "hr": "Dobro: Pratiš pravi kut, ali bez odraza imaš manji doseg.",
+          "de": "Gut: Du folgst der richtigen Ecke, hast ohne Abdruck aber weniger Reichweite."
         }
       },
       {
@@ -61964,15 +61964,15 @@
       },
       {
         "text": {
-          "en": "Return central if the defender forces the ball across the body",
-          "hr": "Vrati se u sredinu ako branič prisili pivota prenijeti loptu preko tijela",
-          "de": "Zur Mitte zurückkehren, wenn der Verteidiger den Ball quer vor den Körper zwingt"
+          "en": "Turn toward the ball side without moving laterally",
+          "hr": "Okreni se prema strani lopte bez bočnog pomaka",
+          "de": "Zur Ballseite ausrichten, ohne seitlich zu verschieben"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — the shooting picture has changed.",
-          "hr": "Dobro: slika šuta se promijenila.",
-          "de": "Gut — das Wurfbild hat sich verändert."
+          "en": "Good: You track the immediate threat, but remain away from the new shot line.",
+          "hr": "Dobro: Pratiš neposrednu prijetnju, ali položaj ostaje udaljen od nove linije šuta.",
+          "de": "Gut: Du verfolgst die direkte Gefahr, bleibst aber neben der neuen Wurflinie."
         }
       },
       {
@@ -62065,15 +62065,15 @@
       },
       {
         "text": {
-          "en": "Hold depth if the defender actually stops the turn",
-          "hr": "Zadrži dubinu ako branič stvarno zaustavi okret",
-          "de": "Die Tiefe halten, wenn der Verteidiger die Drehung tatsächlich stoppt"
+          "en": "Keep a close-range saving stance and watch only the ball",
+          "hr": "Zadrži stav za šut iz blizine i prati samo loptu",
+          "de": "Den Nahwurfstand halten und nur den Ball beobachten"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — then the immediate shot is removed.",
-          "hr": "Dobro: tada je neposredni šut uklonjen.",
-          "de": "Gut — dann ist der direkte Wurf genommen."
+          "en": "Good: You do not underestimate the threat, but miss information about the pivot’s balance.",
+          "hr": "Dobro: Ne podcjenjuješ prijetnju, ali izostavljaš informacije o pivotovoj ravnoteži.",
+          "de": "Gut: Du unterschätzt die Gefahr nicht, lässt aber Informationen zur Balance des Kreisläufers aus."
         }
       },
       {
@@ -62166,15 +62166,15 @@
       },
       {
         "text": {
-          "en": "Hold height if the pivot keeps the ball above the shoulder",
-          "hr": "Zadrži visinu ako pivot drži loptu iznad ramena",
-          "de": "Die Höhe halten, wenn der Ball über der Schulter bleibt"
+          "en": "Maintain body height and watch the pivot’s shoulders",
+          "hr": "Zadrži visinu tijela i prati pivotova ramena",
+          "de": "Die Körperhöhe halten und die Schultern des Kreisläufers beobachten"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — the low release is not present.",
-          "hr": "Dobro: niski izbačaj nije prisutan.",
-          "de": "Gut — der tiefe Abwurf ist nicht vorhanden."
+          "en": "Good: You do not drop early, but the ball indicates release height more directly.",
+          "hr": "Dobro: Ne spuštaš se prerano, ali lopta preciznije pokazuje visinu izbačaja.",
+          "de": "Gut: Du senkst dich nicht zu früh ab, der Ball zeigt die Abwurfhöhe aber direkter."
         }
       },
       {
@@ -62267,15 +62267,15 @@
       },
       {
         "text": {
-          "en": "Shift to the wing immediately after the ball leaves the pivot’s hands",
-          "hr": "Pomakni se prema krilu odmah nakon što lopta napusti pivotove ruke",
-          "de": "Sofort zum Außen verschieben, wenn der Ball die Hände des Kreises verlässt"
+          "en": "Stay aligned with the pivot and watch the shoulders",
+          "hr": "Ostani prema pivotu i prati njegova ramena",
+          "de": "Zum Kreisläufer ausgerichtet bleiben und seine Schultern beobachten"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — possession has then changed.",
-          "hr": "Dobro: tada se posjed promijenio.",
-          "de": "Gut — dann hat der Ballbesitz gewechselt."
+          "en": "Good: You do not immediately follow the feint, but the ball leaving confirms a pass most clearly.",
+          "hr": "Dobro: Ne nasjedaš odmah na varku, ali stvarni odlazak lopte najjasnije potvrđuje dodavanje.",
+          "de": "Gut: Du folgst der Finte nicht sofort, der abgehende Ball bestätigt den Pass aber am deutlichsten."
         }
       },
       {
@@ -62368,15 +62368,15 @@
       },
       {
         "text": {
-          "hr": "Odmah označi i drugog pivota ako ostane slobodan na strani lopte",
-          "en": "Immediately identify the second pivot too if he remains free on the ball side",
-          "de": "Auch den zweiten Kreis sofort benennen, wenn er ballnah frei bleibt"
+          "hr": "Malim pomakom vrati pogled na loptu bez poziva braničima",
+          "en": "Recover sight of the ball with a small adjustment without calling the defenders",
+          "de": "Mit einer kleinen Anpassung Sicht zum Ball gewinnen, ohne die Verteidiger anzusprechen"
         },
         "quality": "good",
         "feedback": {
-          "hr": "Dobro: odmah označi slobodnog pivota; ne čekaj da se prvi problem potpuno riješi.",
-          "en": "Good: identify the free pivot immediately; do not wait for the first issue to be fully resolved.",
-          "de": "Gut: Den freien Kreis sofort benennen und nicht warten, bis das erste Problem vollständig gelöst ist."
+          "hr": "Dobro: Rješavaš zaklonjeni pogled, ali odgovornosti za pivote ostaju neriješene.",
+          "en": "Good: You solve the blocked view, but responsibility for the pivots remains unresolved.",
+          "de": "Gut: Du löst die Sichtbehinderung, die Zuständigkeit für die Kreisläufer bleibt aber ungeklärt."
         }
       },
       {
@@ -62470,15 +62470,15 @@
       },
       {
         "text": {
-          "en": "Secure the first ball if it remains within reach before the second attacker controls it",
-          "hr": "Osiguraj prvu loptu ako je još u dosegu prije kontrole drugog napadača",
-          "de": "Den ersten Ball sichern, wenn er vor der zweiten Kontrolle noch erreichbar ist"
+          "en": "Turn your eyes toward the new ball and extend the nearest hand",
+          "hr": "Okreni pogled prema novoj lopti i pruži najbližu ruku",
+          "de": "Zur neuen Ballposition schauen und die nächste Hand ausstrecken"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — possession ends the second shot.",
-          "hr": "Dobro: siguran posjed sprječava drugi šut.",
-          "de": "Gut — Ballbesitz verhindert den Nachwurf."
+          "en": "Good: You react immediately, but without hip rotation and support you cover less area.",
+          "hr": "Dobro: Odmah reagiraš, ali bez pomoći kukova i oslonca pokrivaš manju površinu.",
+          "de": "Gut: Du reagierst sofort, deckst ohne Hüftdrehung und Abstützen aber weniger Fläche ab."
         }
       },
       {
@@ -62571,15 +62571,15 @@
       },
       {
         "text": {
-          "en": "Hold slightly deeper if the attacker already prepares a lob",
-          "hr": "Ostani malo dublje ako napadač već priprema lob",
-          "de": "Etwas tiefer bleiben, wenn der Angreifer bereits einen Heber vorbereitet"
+          "en": "Hold your current depth and a stable stance toward the ball",
+          "hr": "Zadrži sadašnju dubinu i stabilan stav prema lopti",
+          "de": "Die aktuelle Tiefe und einen stabilen Stand zum Ball halten"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — depth protects the visible finish.",
-          "hr": "Dobro: dubina štiti vidljivi završetak.",
-          "de": "Gut — die Tiefe schützt den sichtbaren Abschluss."
+          "en": "Good: You remain ready for the shot, but do not further reduce the attacker’s space.",
+          "hr": "Dobro: Ostaješ spreman za šut, ali ne smanjuješ dodatno prostor napadaču.",
+          "de": "Gut: Du bleibst wurfbereit, verkleinerst den Raum für den Angreifer aber nicht weiter."
         }
       },
       {
@@ -62672,15 +62672,15 @@
       },
       {
         "text": {
-          "en": "Remain compact if the ball returns above the shoulder before release",
-          "hr": "Ostani kompaktan ako se lopta prije izbačaja vrati iznad ramena",
-          "de": "Kompakt bleiben, wenn der Ball vor dem Abwurf wieder über die Schulter geht"
+          "en": "Move the nearest hand toward the confirmed low release",
+          "hr": "Usmjeri najbližu ruku prema potvrđenom niskom izbačaju",
+          "de": "Die nächste Hand zum erkennbaren tiefen Abwurf führen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — the cue for the low spread has disappeared.",
-          "hr": "Dobro: signal za nisku obranu više nije prisutan.",
-          "de": "Gut — das Signal für die tiefe Abwehr ist verschwunden."
+          "en": "Good: You react to a real cue, but spreading the body would cover more area.",
+          "hr": "Dobro: Reagiraš na stvaran signal, ali širenjem tijela pokrio bi veću površinu.",
+          "de": "Gut: Du reagierst auf ein echtes Signal, mit dem Körper könntest du aber mehr Fläche abdecken."
         }
       },
       {
@@ -62773,15 +62773,15 @@
       },
       {
         "text": {
-          "en": "Advance again only if a new touch sends the ball outside shooting control",
-          "hr": "Ponovno izađi samo ako novi dodir udalji loptu izvan kontrole za šut",
-          "de": "Nur erneut vorrücken, wenn ein neuer Kontakt den Ball aus der Wurfkontrolle bringt"
+          "en": "Stop advancing and watch the attacker’s torso",
+          "hr": "Prekini izlazak i prati napadačev trup",
+          "de": "Das Herauslaufen stoppen und den Rumpf des Angreifers beobachten"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — another long touch creates a new safe moment.",
-          "hr": "Dobro: novi dugi dodir ponovno stvara siguran trenutak za izlazak.",
-          "de": "Gut — ein weiterer langer Kontakt schafft erneut einen sicheren Moment."
+          "en": "Good: The stop is timely, but the next ball movement gives more direct information.",
+          "hr": "Dobro: Zaustavljanje je pravodobno, ali sljedeći pokret lopte daje izravniju informaciju.",
+          "de": "Gut: Das Anhalten ist rechtzeitig, die nächste Ballbewegung liefert aber direktere Informationen."
         }
       },
       {
@@ -62875,15 +62875,15 @@
       },
       {
         "text": {
-          "en": "Hold the set point if the hand returns behind the ball for a direct shot",
-          "hr": "Zadrži postavljeni položaj ako se šaka vrati iza lopte za izravni šut",
-          "de": "Den gesetzten Punkt halten, wenn die Hand für einen direkten Wurf wieder hinter den Ball kommt"
+          "en": "Stay tall at the current depth and track the ball’s upward path",
+          "hr": "Ostani visok na sadašnjoj dubini i prati uzlaznu putanju lopte",
+          "de": "Auf der aktuellen Tiefe groß bleiben und die aufsteigende Ballbahn verfolgen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — the lob cue has then been cancelled.",
-          "hr": "Dobro: signal za lob tada više ne vrijedi.",
-          "de": "Gut — das Hebersignal ist dann aufgehoben."
+          "en": "Good: You recognise the lob, but a short controlled step back would improve coverage.",
+          "hr": "Dobro: Prepoznaješ lob, ali kratak kontroliran korak natrag povećao bi prostor za obranu.",
+          "de": "Gut: Du erkennst den Heber, ein kurzer kontrollierter Rückschritt würde die Abwehr aber erleichtern."
         }
       },
       {
@@ -62977,15 +62977,15 @@
       },
       {
         "text": {
-          "en": "Return neutral if the defender loses the inside shoulder",
-          "hr": "Vrati se u neutralan položaj ako branič izgubi unutarnje rame",
-          "de": "Neutral werden, wenn der Verteidiger die innere Schulter verliert"
+          "en": "Shift toward the outside lane and watch only the attacker",
+          "hr": "Pomakni se prema vanjskom koridoru i prati samo napadača",
+          "de": "Zum äußeren Korridor verschieben und nur den Angreifer beobachten"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — without secure help you must again cover both routes.",
-          "hr": "Dobro: bez sigurne pomoći ponovno moraš čuvati oba smjera.",
-          "de": "Gut — ohne sichere Hilfe musst du wieder beide Wege decken."
+          "en": "Good: You cover the open side, but must also monitor the defender’s control of the middle.",
+          "hr": "Dobro: Pokrivaš otvorenu stranu, ali moraš pratiti zadržava li branič kontrolu sredine.",
+          "de": "Gut: Du deckst die offene Seite, musst aber auch die Kontrolle des Verteidigers zur Mitte verfolgen."
         }
       },
       {
@@ -63079,15 +63079,15 @@
       },
       {
         "text": {
-          "en": "Explode toward the receiver as soon as the ball clearly leaves the carrier",
-          "hr": "Kreni prema primatelju čim lopta jasno napusti ruku igrača s loptom",
-          "de": "Zum Empfänger starten, sobald der Ball die Hand des Ballführers klar verlässt"
+          "en": "Stay facing the ball and wait for the second attacker to receive before shifting",
+          "hr": "Ostani okrenut prema lopti i pričekaj prijem drugog napadača prije pomaka",
+          "de": "Zum Ball ausgerichtet bleiben und erst nach dem Fang des zweiten Angreifers verschieben"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — possession and the shot line have then changed.",
-          "hr": "Dobro: tada su se promijenili posjed i linija šuta.",
-          "de": "Gut — dann haben sich Ballbesitz und Wurflinie verändert."
+          "en": "Good: You do not move too early, but shifting during the pass gives more time.",
+          "hr": "Dobro: Ne odlaziš prerano, ali pomak tijekom leta dodavanja daje više vremena.",
+          "de": "Gut: Du bewegst dich nicht zu früh, Verschieben während des Passes gibt aber mehr Zeit."
         }
       },
       {
@@ -63181,15 +63181,15 @@
       },
       {
         "text": {
-          "en": "Push across immediately when the second pass leaves the hand",
-          "hr": "Odmah se odgurni na drugu stranu kada drugo dodavanje napusti ruku",
-          "de": "Sofort zur Gegenseite abdrücken, wenn der zweite Pass die Hand verlässt"
+          "en": "Align with the right attacker and wait for the second catch before pushing off again",
+          "hr": "Postavi se prema desnom napadaču i pričekaj drugi prijem prije novog odraza",
+          "de": "Zum rechten Angreifer ausrichten und vor dem nächsten Abdruck den zweiten Fang abwarten"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — the new receiver then becomes the current threat.",
-          "hr": "Dobro: novi primatelj tada postaje trenutačna prijetnja.",
-          "de": "Gut — der neue Empfänger wird dann zur aktuellen Gefahr."
+          "en": "Good: You cover the first threat, but waiting for the catch costs time on the second shot line.",
+          "hr": "Dobro: Prvu prijetnju pokrivaš, ali čekanjem prijema gubiš vrijeme za drugu liniju šuta.",
+          "de": "Gut: Du deckst die erste Gefahr, verlierst durch Warten auf den Fang aber Zeit für die zweite Wurflinie."
         }
       },
       {
@@ -63283,15 +63283,15 @@
       },
       {
         "text": {
-          "en": "Adjust laterally within the legal position if the thrower changes the ball-to-goal line",
-          "hr": "Bočno se prilagodi unutar dopuštenog položaja ako izvođač promijeni liniju između lopte i gola",
-          "de": "Innerhalb der legalen Position seitlich anpassen, wenn der Werfer die Ball-Tor-Linie verändert"
+          "en": "Take a legal balanced position closer to goal than usual",
+          "hr": "Zauzmi dopušten stabilan položaj bliže golu nego inače",
+          "de": "Eine regelgerechte stabile Position näher am Tor als gewohnt einnehmen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — lateral alignment may change while the legal depth remains controlled.",
-          "hr": "Dobro: bočno poravnanje može se mijenjati dok dopuštena dubina ostaje pod kontrolom.",
-          "de": "Gut — die seitliche Ausrichtung darf sich ändern, während die legale Tiefe kontrolliert bleibt."
+          "en": "Good: The position is legal, but you depart from your practised starting depth without a clear reason.",
+          "hr": "Dobro: Položaj je dopušten, ali bez razloga odstupaš od uvježbane početne dubine.",
+          "de": "Gut: Die Position ist erlaubt, du weichst aber ohne klaren Grund von der eingeübten Ausgangstiefe ab."
         }
       },
       {
@@ -63385,15 +63385,15 @@
       },
       {
         "text": {
-          "en": "Delay the set if the thrower adds an extra bounce or pause",
-          "hr": "Odgodi postavljanje ako izvođač doda još jedno vođenje ili stanku",
-          "de": "Den Stand verzögern, wenn der Werfer einen zusätzlichen Preller oder eine Pause einfügt"
+          "en": "Ignore the preparation rhythm and watch only the final release",
+          "hr": "Zanemari ritam pripreme i prati samo završni izbačaj",
+          "de": "Den Vorbereitungsrhythmus ausblenden und nur den endgültigen Abwurf verfolgen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — a changed rhythm moves the real release moment.",
-          "hr": "Dobro: promijenjen ritam pomiče stvarni trenutak izbačaja.",
-          "de": "Gut — ein veränderter Rhythmus verschiebt den echten Abwurfzeitpunkt."
+          "en": "Good: You do not guess the direction, but miss a confirmed preparation timing cue.",
+          "hr": "Dobro: Ne pogađaš smjer, ali propuštaš potvrđen signal za vrijeme pripreme.",
+          "de": "Gut: Du errätst keine Richtung, nutzt aber ein bestätigtes Zeitsignal zur Vorbereitung nicht."
         }
       },
       {
@@ -63487,15 +63487,15 @@
       },
       {
         "text": {
-          "en": "Recover a short step only when the hand moves under the ball into a rising release",
-          "hr": "Napravi kratak korak natrag samo kada šaka ode pod loptu i započne uzlazni izbačaj",
-          "de": "Nur bei der Hand unter dem Ball und steigendem Abwurf einen kurzen Schritt zurücknehmen"
+          "en": "Maintain a stable stance and watch the thrower’s shoulders",
+          "hr": "Zadrži stabilan stav i prati ramena izvođača",
+          "de": "Stabil stehen bleiben und die Schultern des Werfers beobachten"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — that is a visible lob action.",
-          "hr": "Dobro: to je vidljiv pokret za lob.",
-          "de": "Gut — das ist eine sichtbare Heberbewegung."
+          "en": "Good: You do not react just to the pause, but hand and ball matter more for identifying a lob.",
+          "hr": "Dobro: Ne reagiraš samo na stanku, ali za razlikovanje loba važniji su šaka i lopta.",
+          "de": "Gut: Du reagierst nicht nur auf die Pause, für einen Heber sind Hand und Ball jedoch aussagekräftiger."
         }
       },
       {
@@ -63589,15 +63589,15 @@
       },
       {
         "text": {
-          "en": "Secure the ball immediately if it remains within reach",
-          "hr": "Odmah osiguraj loptu ako ostane u dosegu",
-          "de": "Den Ball sofort sichern, wenn er erreichbar bleibt"
+          "en": "Track the rebound and prepare your hands toward it without rotating your hips",
+          "hr": "Prati odbijenu loptu i pripremi ruke prema njoj bez okretanja kukova",
+          "de": "Den Abpraller verfolgen und die Hände ausrichten, ohne die Hüfte mitzudrehen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — possession ends the danger most quickly.",
-          "hr": "Dobro: posjed najbrže uklanja opasnost.",
-          "de": "Gut — Ballbesitz beendet die Gefahr am schnellsten."
+          "en": "Good: You locate the ball, but reorienting the whole body improves readiness for a second shot.",
+          "hr": "Dobro: Nalaziš loptu, ali okretanje cijelog tijela poboljšava spremnost za drugi šut.",
+          "de": "Gut: Du findest den Ball, mit dem ganzen Körper ausgerichtet bist du aber besser für den zweiten Wurf bereit."
         }
       },
       {
@@ -63691,15 +63691,15 @@
       },
       {
         "text": {
-          "en": "Use prior direction only as a fallback if the release remains unreadable",
-          "hr": "Prethodni smjer koristi samo kao pričuvnu informaciju ako izbačaj ostane nečitljiv",
-          "de": "Frühere Richtung nur als Rückfallebene nutzen, wenn der Abwurf unlesbar bleibt"
+          "en": "Take your usual stance and track the release without your normal breathing reset",
+          "hr": "Zauzmi uobičajen stav i prati izbačaj bez uobičajenog smirivanja disanja",
+          "de": "Den gewohnten Stand einnehmen und den Abwurf ohne die übliche Atemberuhigung verfolgen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — history may break a final tie, but it must not replace the current cue.",
-          "hr": "Dobro: prethodni pokušaji mogu pomoći kao posljednji oslonac, ali ne smiju zamijeniti trenutačni signal.",
-          "de": "Gut — Historie kann als letzte Hilfe dienen, darf aber das aktuelle Signal nicht ersetzen."
+          "en": "Good: You base the decision on the release, but do not use your complete practised routine.",
+          "hr": "Dobro: Odluku temeljiš na izbačaju, ali ne koristiš cijelu uvježbanu rutinu.",
+          "de": "Gut: Du entscheidest anhand des Abwurfs, nutzt aber nicht deine vollständige eingeübte Routine."
         }
       },
       {
@@ -63793,15 +63793,15 @@
       },
       {
         "text": {
-          "en": "React to the first lift only if the ball now continues directly into release",
-          "hr": "Na prvo podizanje reagiraj samo ako se lopta sada bez stanke nastavi u izbačaj",
-          "de": "Auf das erste Heben nur reagieren, wenn der Ball diesmal direkt in den Abwurf übergeht"
+          "en": "Wait until the ball leaves the hand without tracking arm acceleration",
+          "hr": "Pričekaj da lopta napusti ruku, bez praćenja ubrzanja ruke",
+          "de": "Warten, bis der Ball die Hand verlässt, ohne die Armbeschleunigung zu verfolgen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — a genuine continuous release is different from the previous pause.",
-          "hr": "Dobro: stvarni kontinuirani izbačaj razlikuje se od prethodne stanke.",
-          "de": "Gut — ein echter durchgehender Abwurf unterscheidet sich von der bisherigen Pause."
+          "en": "Good: You avoid repeating the early reaction, but discard useful later release cues.",
+          "hr": "Dobro: Ne ponavljaš preranu reakciju, ali odbacuješ korisne kasnije znakove izbačaja.",
+          "de": "Gut: Du vermeidest die frühe Reaktion, lässt aber nützliche spätere Abwurfsignale aus."
         }
       },
       {
@@ -63895,15 +63895,15 @@
       },
       {
         "text": {
-          "en": "Discard the cue if the thrower removes the pause in the current attempt",
-          "hr": "Odbaci taj signal ako izvođač u ovom pokušaju ukloni stanku",
-          "de": "Den Hinweis verwerfen, wenn der Werfer die Pause diesmal weglässt"
+          "en": "Disregard all previous attempts and watch only the current thrower",
+          "hr": "Zanemari sve prethodne pokušaje i prati samo trenutačnog izvođača",
+          "de": "Alle früheren Versuche ausblenden und nur den aktuellen Werfer beobachten"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — changed live behaviour overrides old memory.",
-          "hr": "Dobro: promijenjeno ponašanje u ovom pokušaju ima prednost pred starim podatkom.",
-          "de": "Gut — verändertes aktuelles Verhalten hat Vorrang vor alter Erinnerung."
+          "en": "Good: You avoid overload, but lose confirmed information about this player’s pause.",
+          "hr": "Dobro: Izbjegavaš preopterećenje, ali gubiš potvrđenu informaciju o njegovoj stanci.",
+          "de": "Gut: Du vermeidest Überlastung, verlierst aber bestätigte Informationen über seine Pause."
         }
       },
       {
@@ -63998,15 +63998,15 @@
       },
       {
         "text": {
-          "en": "Remain neutral if the far defender does not confirm before the jump",
-          "hr": "Ostani neutralan ako dalji branič ne potvrdi prije skoka",
-          "de": "Neutral bleiben, wenn der ferne Verteidiger vor dem Sprung nicht bestätigt"
+          "en": "Call the new defender and the agreed side without requesting confirmation",
+          "hr": "Pozovi novog braniča i dogovorenu stranu bez traženja potvrde",
+          "de": "Den neuen Verteidiger und die vereinbarte Seite ansagen, ohne Bestätigung einzuholen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — an unconfirmed handover cannot support a one-sided position.",
-          "hr": "Dobro: nepotvrđena predaja ne dopušta jednostrano postavljanje.",
-          "de": "Gut — eine unbestätigte Übergabe trägt keine einseitige Position."
+          "en": "Good: You update responsibility, but do not know whether the new defender accepted the agreement.",
+          "hr": "Dobro: Ažuriraš odgovornost, ali ne znaš je li novi branič preuzeo dogovor.",
+          "de": "Gut: Du aktualisierst die Zuständigkeit, weißt aber nicht, ob der neue Verteidiger die Absprache übernommen hat."
         }
       },
       {
@@ -64100,15 +64100,15 @@
       },
       {
         "text": {
-          "en": "Return neutral if the front defender loses shoulder control",
-          "hr": "Vrati se u neutralan položaj ako prednji branič izgubi kontrolu ramena",
-          "de": "Neutral werden, wenn der Vorgezogene die Schulterkontrolle verliert"
+          "en": "Follow the ball left without checking the front defender’s control",
+          "hr": "Prati loptu ulijevo, bez provjere kontrole prednjeg braniča",
+          "de": "Dem Ball nach links folgen, ohne die Kontrolle des vorgezogenen Verteidigers zu prüfen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — both channels reopen when the defensive control disappears.",
-          "hr": "Dobro: gubitkom obrambene kontrole ponovno se otvaraju oba koridora.",
-          "de": "Gut — mit dem Verlust der Kontrolle öffnen sich wieder beide Spuren."
+          "en": "Good: You follow the correct lane, but a change in defensive control can reopen the other side.",
+          "hr": "Dobro: Pratiš pravi koridor, ali promjena kontrole braniča može otvoriti i drugu stranu.",
+          "de": "Gut: Du folgst dem richtigen Korridor, veränderte Abwehrkontrolle kann aber die andere Seite wieder öffnen."
         }
       },
       {
@@ -64202,15 +64202,15 @@
       },
       {
         "text": {
-          "en": "Re-centre if the wall changes after your first call",
-          "hr": "Vrati se prema sredini ako se blok promijeni nakon prvog poziva",
-          "de": "Zur Mitte zurückkehren, wenn sich der Block nach dem ersten Ruf verändert"
+          "en": "Ask the end defenders to confirm block width without assigning the outside trajectories",
+          "hr": "Pozovi krajnje braniče da potvrde širinu bloka bez dogovora o vanjskim putanjama",
+          "de": "Die äußeren Verteidiger um Bestätigung der Blockbreite bitten, ohne die äußeren Wurfbahnen zuzuordnen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — a changed wall cancels the original windows.",
-          "hr": "Dobro: promijenjen blok poništava početne otvore.",
-          "de": "Gut — ein veränderter Block hebt die ursprünglichen Fenster auf."
+          "en": "Good: You clarify width, but responsibility at the edges of the block remains incomplete.",
+          "hr": "Dobro: Razjašnjavaš širinu, ali podjela odgovornosti uz rubove bloka ostaje nepotpuna.",
+          "de": "Gut: Du klärst die Breite, die Zuständigkeit an den Blockrändern bleibt aber unvollständig."
         }
       },
       {
@@ -64305,15 +64305,15 @@
       },
       {
         "text": {
-          "en": "Hold depth if the pass is fast enough for the receiver to arrive first",
-          "hr": "Zadrži dubinu ako je dodavanje dovoljno brzo da primatelj prvi stigne do lopte",
-          "de": "Die Tiefe halten, wenn der Pass schnell genug für den Empfänger ist"
+          "en": "Take a short step toward the ball, then stop and prepare for the receiver’s shot",
+          "hr": "Kratko izađi prema lopti, zatim stani i pripremi obranu prijema",
+          "de": "Kurz zum Ball herausgehen, dann anhalten und den Wurf des Empfängers vorbereiten"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — do not create a collision when you are not first.",
-          "hr": "Dobro: ne ulazi u mogući sudar kada nemaš prednost do lopte.",
-          "de": "Gut — keine Kollision riskieren, wenn du nicht zuerst am Ball bist."
+          "en": "Good: You narrow the angle, but miss the explicitly safe opportunity to secure the ball first.",
+          "hr": "Dobro: Smanjuješ kut, ali propuštaš izričito sigurnu priliku da prvi osiguraš loptu.",
+          "de": "Gut: Du verkürzt den Winkel, verpasst aber die ausdrücklich sichere Möglichkeit, den Ball zuerst zu sichern."
         }
       },
       {
@@ -64407,15 +64407,15 @@
       },
       {
         "text": {
-          "en": "Hold the current depth if a defender recovers into the shooting lane",
-          "hr": "Zadrži trenutačnu dubinu ako se branič vrati u liniju šuta",
-          "de": "Die aktuelle Tiefe halten, wenn ein Verteidiger in die Wurflinie zurückkommt"
+          "en": "Hold a stable position and track the drive without an early step forward",
+          "hr": "Zadrži stabilan položaj i prati prodor bez ranog koraka naprijed",
+          "de": "Stabil stehen und den Durchbruch ohne frühen Schritt nach vorn verfolgen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — recovered pressure changes the need to advance.",
-          "hr": "Dobro: povratak braniča mijenja potrebu za izlaskom.",
-          "de": "Gut — zurückgewonnener Druck verändert die Notwendigkeit vorzurücken."
+          "en": "Good: You remain ready, but do not use the extra distance to narrow the angle.",
+          "hr": "Dobro: Ostaješ spreman, ali ne koristiš dodatnu udaljenost za smanjenje kuta.",
+          "de": "Gut: Du bleibst bereit, nutzt die zusätzliche Entfernung aber nicht zur Winkelverkürzung."
         }
       },
       {
@@ -64509,15 +64509,15 @@
       },
       {
         "text": {
-          "en": "Repeat the call until the right defender confirms contact",
-          "hr": "Ponavljaj poziv dok desni branič ne potvrdi kontakt",
-          "de": "Den Ruf wiederholen, bis der rechte Verteidiger Kontakt bestätigt"
+          "en": "Warn about the pivot changing sides without naming the new marker",
+          "hr": "Upozori na pivota koji mijenja stranu bez imenovanja njegova novog čuvara",
+          "de": "Vor dem Seitenwechsel des Kreisläufers warnen, ohne seinen neuen Gegenspieler zu benennen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — confirmation completes the handover.",
-          "hr": "Dobro: potvrda dovršava predaju.",
-          "de": "Gut — Bestätigung vollendet die Übergabe."
+          "en": "Good: The warning is early, but who takes the pivot remains unclear.",
+          "hr": "Dobro: Upozorenje stiže rano, ali nije jasno tko preuzima pivota.",
+          "de": "Gut: Die Warnung kommt früh, es bleibt aber unklar, wer den Kreisläufer übernimmt."
         }
       },
       {
@@ -64611,15 +64611,15 @@
       },
       {
         "text": {
-          "en": "Stay inside if the attacker accelerates and can reach the ball at the same time",
-          "hr": "Ostani u prostoru ako napadač ubrza i može istodobno stići do lopte",
-          "de": "Im Torraum bleiben, wenn der Angreifer beschleunigt und gleichzeitig ankommt"
+          "en": "Approach the area line and prepare a save instead of winning the loose ball",
+          "hr": "Približi se crti prostora i pripremi obranu umjesto osvajanja slobodne lopte",
+          "de": "Zur Torraumlinie gehen und eine Abwehr vorbereiten, statt den freien Ball zu gewinnen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — equal arrival removes the safe sweeping window.",
-          "hr": "Dobro: istodoban dolazak uklanja siguran trenutak za izlazak.",
-          "de": "Gut — gleichzeitiges Ankommen nimmt das sichere Zeitfenster."
+          "en": "Good: You reduce shooting space, but do not use the confirmed advantage to the loose ball.",
+          "hr": "Dobro: Smanjuješ prostor za šut, ali ne koristiš potvrđenu prednost do slobodne lopte.",
+          "de": "Gut: Du verkleinerst den Wurfraum, nutzt aber den bestätigten Vorsprung zum freien Ball nicht."
         }
       },
       {
@@ -64713,15 +64713,15 @@
       },
       {
         "text": {
-          "en": "Stay on the existing line if the defender immediately clears the release view",
-          "hr": "Ostani na postojećoj liniji ako branič odmah oslobodi pogled na izbačaj",
-          "de": "Auf der bestehenden Linie bleiben, wenn der Verteidiger die Abwurfsicht sofort freigibt"
+          "en": "Seek the ball with a small head movement without adjusting your feet",
+          "hr": "Malim pomakom glave potraži loptu bez prilagodbe stopala",
+          "de": "Den Ball mit einer kleinen Kopfbewegung suchen, ohne die Füße anzupassen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — no additional movement is needed once sight returns.",
-          "hr": "Dobro: nakon povratka pogleda nije potreban dodatni pomak.",
-          "de": "Gut — nach wiederhergestellter Sicht ist keine weitere Bewegung nötig."
+          "en": "Good: You try to recover sight, but coordinated footwork better preserves the saving position.",
+          "hr": "Dobro: Pokušavaš vratiti pogled, ali usklađen rad stopala bolje čuva položaj za obranu.",
+          "de": "Gut: Du suchst wieder Sicht, abgestimmte Fußarbeit erhält die Abwehrposition jedoch besser."
         }
       },
       {
@@ -64815,15 +64815,15 @@
       },
       {
         "text": {
-          "en": "Complete the original corner action only if the touch does not change the path",
-          "hr": "Dovrši početni pokret prema kutu samo ako dodir ne promijeni putanju",
-          "de": "Die ursprüngliche Eckaktion nur beenden, wenn die Berührung den Weg nicht verändert"
+          "en": "Cancel the corner push-off and turn your torso toward the dropping ball",
+          "hr": "Prekini odraz prema kutu i usmjeri trup prema padajućoj lopti",
+          "de": "Den Abdruck zur Ecke abbrechen und den Rumpf zum fallenden Ball ausrichten"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — a touch without a trajectory change does not require a new action.",
-          "hr": "Dobro: dodir bez promjene putanje ne zahtijeva novu obranu.",
-          "de": "Gut — eine Berührung ohne Flugbahnänderung verlangt keine neue Aktion."
+          "en": "Good: You adapt to the new trajectory, but the hands can cover the central ball sooner.",
+          "hr": "Dobro: Mijenjaš odluku prema novoj putanji, ali ruke mogu brže zatvoriti središnju loptu.",
+          "de": "Gut: Du passt dich der neuen Flugbahn an, die Hände können den zentralen Ball aber früher abdecken."
         }
       },
       {
@@ -64917,15 +64917,15 @@
       },
       {
         "text": {
-          "en": "Repeat only the receiving defender’s name once the releasing defender confirms",
-          "hr": "Nakon potvrde braniča koji predaje ponavljaj samo ime braniča koji preuzima",
-          "de": "Nach Bestätigung des Abgebenden nur den Namen des Übernehmenden wiederholen"
+          "en": "Call the right central defender to take the pivot without checking the completed handover",
+          "hr": "Pozovi desnog središnjeg braniča da preuzme pivota bez provjere nove predaje",
+          "de": "Den rechten Innenverteidiger zur Übernahme auffordern, ohne den Abschluss zu prüfen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — attention can then focus on completing new contact.",
-          "hr": "Dobro: pažnja se tada usmjerava na dovršavanje novog kontakta.",
-          "de": "Gut — die Aufmerksamkeit kann dann auf den neuen Kontakt gehen."
+          "en": "Good: You name the responsible defender, but the takeover is not confirmed.",
+          "hr": "Dobro: Imenuješ odgovornog braniča, ali preuzimanje nije potvrđeno.",
+          "de": "Gut: Du benennst den zuständigen Verteidiger, die Übernahme ist aber nicht bestätigt."
         }
       },
       {
@@ -65019,15 +65019,15 @@
       },
       {
         "text": {
-          "en": "Shorten the call if the defender has already turned and located the wing",
-          "hr": "Skrati poziv ako se branič već okrenuo i pronašao krilo",
-          "de": "Den Ruf verkürzen, wenn der Verteidiger sich bereits gedreht und den Außen gefunden hat"
+          "en": "Warn early about the wide right wing without naming the wing defender",
+          "hr": "Rano upozori na široko desno krilo bez imenovanja krilnog braniča",
+          "de": "Früh vor dem breiten Rechtsaußen warnen, ohne den Außenverteidiger zu benennen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — visual confirmation reduces the need for repeated detail.",
-          "hr": "Dobro: vizualna potvrda smanjuje potrebu za ponavljanjem cijelog poziva.",
-          "de": "Gut — Sichtbestätigung reduziert den Bedarf an Wiederholung."
+          "en": "Good: The warning is timely, but who must react remains unclear.",
+          "hr": "Dobro: Upozorenje je pravodobno, ali nije jasno tko mora reagirati.",
+          "de": "Gut: Die Warnung ist rechtzeitig, es bleibt aber unklar, wer reagieren muss."
         }
       },
       {
@@ -65120,15 +65120,15 @@
       },
       {
         "text": {
-          "en": "Assign the wide runners after the central lane is confirmed closed",
-          "hr": "Zatim odredi tko preuzima trkače u širini, nakon potvrde da je sredina zatvorena",
-          "de": "Die breiten Läufer zuordnen, nachdem die Mittelspur bestätigt geschlossen ist"
+          "en": "Immediately call for the middle to be closed without naming the responsible defender",
+          "hr": "Odmah pozovi zatvaranje sredine bez imenovanja odgovornog braniča",
+          "de": "Sofort das Schließen der Mitte fordern, ohne einen zuständigen Verteidiger zu benennen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — wide responsibility follows the first central priority.",
-          "hr": "Dobro: odgovornost za širinu slijedi nakon prvog središnjeg prioriteta.",
-          "de": "Gut — breite Zuordnung folgt nach der zentralen Priorität."
+          "en": "Good: The priority is correct, but a general call does not ensure the runner is marked.",
+          "hr": "Dobro: Prioritet je ispravan, ali opći poziv ne jamči preuzimanje trkača.",
+          "de": "Gut: Die Priorität stimmt, ein allgemeiner Ruf sichert die Zuordnung des Läufers aber nicht."
         }
       },
       {
@@ -65223,15 +65223,15 @@
       },
       {
         "text": {
-          "en": "Then shift together toward the ball side while keeping weak-side central help",
-          "hr": "Zatim se zajedno pomaknite prema strani lopte, uz zadržanu središnju pomoć sa slabije strane",
-          "de": "Danach gemeinsam zur Ballseite verschieben und ballferne zentrale Hilfe behalten"
+          "en": "Call the nearest central defender back to the pivot",
+          "hr": "Pozovi najbližeg središnjeg braniča da se vrati pivotu",
+          "de": "Den nächsten Innenverteidiger zum Kreisläufer zurückrufen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — width is defended without breaking the middle again.",
-          "hr": "Dobro: širina se brani bez ponovnog otvaranja sredine.",
-          "de": "Gut — Breite wird verteidigt, ohne die Mitte erneut zu öffnen."
+          "en": "Good: You restore pivot contact, but both defenders must coordinate to close the middle.",
+          "hr": "Dobro: Vraćaš kontakt s pivotom, ali za zatvaranje sredine treba uskladiti oba braniča.",
+          "de": "Gut: Du stellst Kontakt zum Kreis her, zum Schließen der Mitte müssen aber beide Verteidiger zusammenarbeiten."
         }
       },
       {
@@ -65325,15 +65325,15 @@
       },
       {
         "text": {
-          "en": "Stay ready and repeat the call if the player does not react immediately",
-          "hr": "Ostani spreman i ponovi poziv ako igrač odmah ne reagira",
-          "de": "Bereit bleiben und den Ruf wiederholen, wenn der Spieler nicht sofort reagiert"
+          "en": "Wait at your substitution line and enter only after your teammate fully leaves, without calling",
+          "hr": "Čekaj kod svoje linije za zamjene i uđi tek kad suigrač potpuno izađe, bez poziva",
+          "de": "An der eigenen Wechsellinie warten und erst nach vollständigem Verlassen des Mitspielers ohne Zuruf eintreten"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — urgency continues without creating an early entry.",
-          "hr": "Dobro: zadržavaš hitnost bez preranog ulaska.",
-          "de": "Gut — die Dringlichkeit bleibt, ohne zu früh einzutreten."
+          "en": "Good: The substitution is legal, but naming your teammate can speed up the exit.",
+          "hr": "Dobro: Zamjena je dopuštena, ali imenovanjem suigrača možeš ubrzati njegov izlazak.",
+          "de": "Gut: Der Wechsel ist erlaubt, ein namentlicher Zuruf kann das Verlassen aber beschleunigen."
         }
       },
       {
@@ -65427,15 +65427,15 @@
       },
       {
         "text": {
-          "en": "Release quickly if the ball becomes secure and the wing lane remains open",
-          "hr": "Brzo dodaj ako lopta postane sigurna, a koridor prema krilu ostane otvoren",
-          "de": "Schnell abspielen, wenn der Ball sicher und die Außenspur offen bleibt"
+          "en": "Secure the ball with both hands and remain in the saving position",
+          "hr": "Osiguraj loptu objema rukama i ostani u završnom položaju obrane",
+          "de": "Den Ball beidhändig sichern und in der Abwehrposition bleiben"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — speed follows control and a verified lane.",
-          "hr": "Dobro: brzina slijedi nakon kontrole i potvrđenog koridora.",
-          "de": "Gut — Tempo folgt auf Kontrolle und bestätigte Spur."
+          "en": "Good: You protect possession, but without looking up do not assess the outlet.",
+          "hr": "Dobro: Čuvaš posjed, ali bez podizanja pogleda ne provjeravaš priliku za dodavanje.",
+          "de": "Gut: Du sicherst den Ballbesitz, prüfst ohne Aufblicken aber die Passmöglichkeit nicht."
         }
       },
       {
@@ -65529,15 +65529,15 @@
       },
       {
         "text": {
-          "en": "Hold the ball if a retreating defender closes the middle before release",
-          "hr": "Zadrži loptu ako branič koji se vraća zatvori sredinu prije izbačaja",
-          "de": "Den Ball halten, wenn ein zurücklaufender Verteidiger die Mitte vor dem Abwurf schließt"
+          "en": "Pass to the centre back’s current position rather than ahead",
+          "hr": "Dodaj srednjem vanjskom u trenutačni položaj umjesto ispred njega",
+          "de": "Rückraum Mitte an der aktuellen Position statt in den Lauf anspielen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — do not force the correct idea into a closed lane.",
-          "hr": "Dobro: ne forsiraj dobru ideju kroz zatvoren koridor.",
-          "de": "Gut — die richtige Idee nicht in eine geschlossene Spur erzwingen."
+          "en": "Good: You choose the free player, but a pass into the run preserves attacking speed better.",
+          "hr": "Dobro: Biraš slobodnog igrača, ali dodavanje u trk bolje čuva brzinu napada.",
+          "de": "Gut: Du wählst den freien Spieler, ein Pass in den Lauf erhält das Angriffstempo jedoch besser."
         }
       },
       {
@@ -65631,15 +65631,15 @@
       },
       {
         "text": {
-          "en": "Keep possession if the central presser drops and closes that receiver",
-          "hr": "Zadrži posjed ako se središnji igrač pritiska povuče i zatvori primatelja",
-          "de": "Den Ball halten, wenn der zentrale Pressende zurückfällt und den Empfänger schließt"
+          "en": "Pass firmly to the free centre back and remain where you are",
+          "hr": "Čvrsto dodaj slobodnom srednjem vanjskom i ostani na mjestu",
+          "de": "Den freien Rückraum Mitte fest anspielen und an Ort und Stelle bleiben"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — pressure escape must use a lane that remains open.",
-          "hr": "Dobro: izlazak iz pritiska mora koristiti koridor koji je ostao otvoren.",
-          "de": "Gut — die Pressinglösung braucht eine weiterhin offene Spur."
+          "en": "Good: You beat the first pressure, but offer no support for continued possession.",
+          "hr": "Dobro: Izlaziš iz prvog pritiska, ali ne nudiš podršku za nastavak posjeda.",
+          "de": "Gut: Du überwindest den ersten Druck, bietest aber keine Unterstützung für den weiteren Ballbesitz."
         }
       },
       {
@@ -65733,15 +65733,15 @@
       },
       {
         "text": {
-          "en": "Use a safer shorter pass if an opponent enters the direct central lane",
-          "hr": "Upotrijebi sigurnije kraće dodavanje ako suparnik uđe u izravni središnji koridor",
-          "de": "Einen sichereren kürzeren Pass nutzen, wenn ein Gegner die direkte Mittelspur betritt"
+          "en": "Collect the ball and pass safely after rechecking the already open lane",
+          "hr": "Uzmi loptu i sigurno dodaj izvođaču nakon dodatne provjere već otvorenog koridora",
+          "de": "Den Ball holen und nach erneuter Prüfung des bereits offenen Korridors sicher zum Ausführenden passen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — speed is useful only through a lane that remains open.",
-          "hr": "Dobro: brzina vrijedi samo kroz koridor koji je ostao otvoren.",
-          "de": "Gut — Tempo hilft nur durch eine weiterhin offene Spur."
+          "en": "Good: The pass is controlled, but an unnecessary extra check slows the restart.",
+          "hr": "Dobro: Dodavanje je kontrolirano, ali nepotrebna dodatna provjera usporava početak.",
+          "de": "Gut: Der Pass ist kontrolliert, eine unnötige Zusatzprüfung verlangsamt aber den Anwurf."
         }
       },
       {
@@ -65834,15 +65834,15 @@
       },
       {
         "text": {
-          "en": "Abort the throw if a player enters the flight path before release",
-          "hr": "Odustani od bacanja ako igrač prije izbačaja uđe u putanju",
-          "de": "Den Wurf abbrechen, wenn vor dem Abwurf ein Spieler in die Flugbahn läuft"
+          "en": "Keep secure possession and wait for your attack to organise",
+          "hr": "Zadrži siguran posjed i pričekaj organizaciju svojeg napada",
+          "de": "Den Ballbesitz sichern und den Aufbau des eigenen Angriffs abwarten"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — the decision must remain valid until the ball leaves the hand.",
-          "hr": "Dobro: odluka mora ostati valjana sve dok lopta ne napusti ruku.",
-          "de": "Gut — die Entscheidung muss bis zum Abwurf gültig bleiben."
+          "en": "Good: You avoid a turnover, but pass up the described clear empty-goal opportunity.",
+          "hr": "Dobro: Ne riskiraš gubitak, ali propuštaš opisanu čistu priliku za prazan gol.",
+          "de": "Gut: Du vermeidest einen Ballverlust, lässt aber die beschriebene klare Chance aufs leere Tor aus."
         }
       },
       {
@@ -65936,15 +65936,15 @@
       },
       {
         "text": {
-          "en": "Use a faster outlet only if a verified numerical advantage appears before release",
-          "hr": "Brže dodaj naprijed samo ako se prije izbačaja pojavi potvrđena brojčana prednost",
-          "de": "Nur bei bestätigter Überzahl vor dem Abwurf schneller nach vorn spielen"
+          "en": "Pass safely to the free half defender without calling for controlled possession",
+          "hr": "Sigurno dodaj slobodnom polubranitelju bez poziva na kontrolirani posjed",
+          "de": "Den freien Halbverteidiger sicher anspielen, ohne kontrollierten Ballbesitz anzusagen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — a real advantage may justify changing the tempo.",
-          "hr": "Dobro: stvarna prednost može opravdati promjenu tempa.",
-          "de": "Gut — ein echter Vorteil kann den Tempowechsel rechtfertigen."
+          "en": "Good: The pass fits, but you do not communicate the endgame plan to the team.",
+          "hr": "Dobro: Dodavanje je prikladno, ali momčadi ne prenosiš plan za završnicu.",
+          "de": "Gut: Der Pass passt, du vermittelst der Mannschaft aber keinen Plan für die Schlussphase."
         }
       },
       {
@@ -66037,15 +66037,15 @@
       },
       {
         "text": {
-          "en": "Keep the long option only if the defender leaves the lane again before release",
-          "hr": "Zadrži dugo dodavanje samo ako branič ponovno napusti koridor prije izbačaja",
-          "de": "Die lange Option nur behalten, wenn der Verteidiger die Spur vor dem Abwurf wieder verlässt"
+          "en": "Cancel the long pass and keep secure possession",
+          "hr": "Prekini dugo dodavanje i zadrži siguran posjed",
+          "de": "Den langen Pass abbrechen und den Ballbesitz sichern"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — the original advantage must be visibly restored.",
-          "hr": "Dobro: početna prednost mora se vidljivo vratiti.",
-          "de": "Gut — der ursprüngliche Vorteil muss sichtbar wiederhergestellt sein."
+          "en": "Good: You avoid an interception, but do not use the confirmed free short pass.",
+          "hr": "Dobro: Izbjegavaš presijecanje, ali ne koristiš potvrđeno slobodno kratko dodavanje.",
+          "de": "Gut: Du vermeidest das Abfangen, nutzt aber den bestätigt freien kurzen Pass nicht."
         }
       },
       {
@@ -66140,15 +66140,15 @@
       },
       {
         "text": {
-          "en": "Repeat the cue when the next block responsibility becomes visible",
-          "hr": "Ponovi dogovor kada odgovornost za sljedeći blok postane vidljiva",
-          "de": "Den Hinweis wiederholen, sobald die nächste Blockverantwortung sichtbar wird"
+          "en": "Return your eyes to the ball and regain balance without renewing the defender agreement",
+          "hr": "Vrati pogled na loptu i stabilan stav bez ponovnog dogovora s braničem",
+          "de": "Den Blick zum Ball zurücknehmen und stabil stehen, ohne die Abwehrabsprache zu erneuern"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — the correction transfers into the next live action.",
-          "hr": "Dobro: ispravak se prenosi u sljedeću stvarnu akciju.",
-          "de": "Gut — die Korrektur geht in die nächste echte Aktion über."
+          "en": "Good: You refocus on play, but the cause of the previous error remains unresolved.",
+          "hr": "Dobro: Vraćaš pažnju u igru, ali uzrok prethodne pogreške ostaje neriješen.",
+          "de": "Gut: Du konzentrierst dich wieder aufs Spiel, die Ursache des vorherigen Fehlers bleibt aber ungeklärt."
         }
       },
       {
@@ -66241,15 +66241,15 @@
       },
       {
         "text": {
-          "en": "Take a long outlet later only when control and lane are both clearly restored",
-          "hr": "Kasnije ponovno odigraj dugo dodavanje samo kada su kontrola i koridor jasno potvrđeni",
-          "de": "Später nur dann wieder lang spielen, wenn Kontrolle und Spur klar bestätigt sind"
+          "en": "Keep the ball safe and wait for the attack to set up",
+          "hr": "Zadrži sigurnu loptu i pričekaj postavljanje napada",
+          "de": "Den Ball sichern und den Aufbau des Angriffs abwarten"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — the skill is not abandoned; its conditions are restored.",
-          "hr": "Dobro: ne odbacuješ vještinu, nego ponovno tražiš njezine uvjete.",
-          "de": "Gut — die Fähigkeit wird nicht aufgegeben, sondern ihre Bedingungen werden wiederhergestellt."
+          "en": "Good: You avoid another rushed decision, but overlook the already open short receiver.",
+          "hr": "Dobro: Izbjegavaš novu ishitrenu odluku, ali propuštaš već otvorenog kratkog primatelja.",
+          "de": "Gut: Du vermeidest eine weitere überhastete Entscheidung, nutzt aber den bereits freien kurzen Empfänger nicht."
         }
       },
       {
@@ -66343,15 +66343,15 @@
       },
       {
         "text": {
-          "en": "Shift to the complementary side if the block clearly closes one lane",
-          "hr": "Pomakni se prema suprotnoj strani ako blok jasno zatvori jednu liniju",
-          "de": "Zur Gegenseite verschieben, wenn der Block eine Spur klar schließt"
+          "en": "Track the release in balance without checking which side the block covers",
+          "hr": "Prati izbačaj u ravnoteži bez provjere koju stranu blok zatvara",
+          "de": "Den Abwurf im Gleichgewicht verfolgen, ohne die abgedeckte Blockseite zu prüfen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — a confirmed block changes the space you own.",
-          "hr": "Dobro: potvrđeni blok mijenja prostor koji preuzimaš.",
-          "de": "Gut — ein bestätigter Block verändert deinen Raum."
+          "en": "Good: You do not guess a corner, but do not fully use the established block.",
+          "hr": "Dobro: Ne pogađaš kut, ali ne koristiš potpuno suradnju s postavljenim blokom.",
+          "de": "Gut: Du errätst keine Ecke, nutzt den stehenden Block aber nicht vollständig."
         }
       },
       {
@@ -66445,15 +66445,15 @@
       },
       {
         "text": {
-          "en": "Return neutral if the attack begins differently from the expected action",
-          "hr": "Vrati se u neutralan položaj ako napad započne drukčije od očekivane akcije",
-          "de": "Neutral werden, wenn der Angriff anders als erwartet beginnt"
+          "en": "Repeat the block side and pivot marker without requesting confirmations",
+          "hr": "Ponovi stranu bloka i čuvara pivota bez traženja potvrda",
+          "de": "Die Blockseite und den Gegenspieler am Kreis wiederholen, ohne Bestätigungen einzuholen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — the plan guides but does not override new live information.",
-          "hr": "Dobro: plan usmjerava, ali ne poništava nove informacije na terenu.",
-          "de": "Gut — der Plan führt, überstimmt aber keine neue Live-Information."
+          "en": "Good: You recall the agreement, but neither defender’s acceptance is confirmed.",
+          "hr": "Dobro: Podsjećaš na dogovor, ali još nije potvrđeno da su ga oba braniča preuzela.",
+          "de": "Gut: Du erinnerst an die Absprache, die Übernahme durch beide Verteidiger ist aber nicht bestätigt."
         }
       },
       {
@@ -66546,15 +66546,15 @@
       },
       {
         "text": {
-          "en": "Stay neutral if the thrower changes the familiar timing routine",
-          "hr": "Ostani neutralan ako izvođač promijeni poznatu stanku u pripremi",
-          "de": "Neutral bleiben, wenn der Werfer die bekannte Timingroutine ändert"
+          "en": "Complete the substitution in time and take your practised stance without the video cue",
+          "hr": "Dovrši zamjenu na vrijeme i pripremi uvježban stav bez informacije sa snimke",
+          "de": "Rechtzeitig wechseln und den eingeübten Stand ohne den Videohinweis einnehmen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — changed live behaviour cancels the old cue.",
-          "hr": "Dobro: promijenjeno ponašanje poništava staru informaciju.",
-          "de": "Gut — verändertes Live-Verhalten hebt den alten Hinweis auf."
+          "en": "Good: You are ready without rushing, but do not use the thrower’s confirmed pause.",
+          "hr": "Dobro: Spreman si bez žurbe, ali ne koristiš potvrđenu stanku izvođača.",
+          "de": "Gut: Du bist ohne Hektik bereit, nutzt aber die bestätigte Pause des Werfers nicht."
         }
       },
       {
@@ -66649,15 +66649,15 @@
       },
       {
         "text": {
-          "en": "Catch the ball only if its speed drops enough for secure two-hand control",
-          "hr": "Hvataj loptu samo ako joj brzina dovoljno padne za siguran prihvat objema rukama",
-          "de": "Den Ball nur fangen, wenn sein Tempo für sichere beidhändige Kontrolle sinkt"
+          "en": "Stop the low shot firmly without trying to catch it, then immediately track the rebound",
+          "hr": "Čvrsto zaustavi niski šut bez pokušaja hvatanja, zatim odmah prati odbijanac",
+          "de": "Den tiefen Wurf fest ohne Fangversuch abwehren und sofort den Abpraller verfolgen"
         },
         "quality": "good",
         "feedback": {
-          "en": "Good — secure possession is better when it is truly available.",
-          "hr": "Dobro: siguran posjed bolji je kada je stvarno dostupan.",
-          "de": "Gut — sicherer Ballbesitz ist besser, wenn er wirklich möglich ist."
+          "en": "Good: You avoid an unsafe catch, but directing the rebound away from attackers controls the next phase better.",
+          "hr": "Dobro: Ne forsiraš nesigurno hvatanje, ali ciljano odbijanje dalje od napadača bolje kontrolira nastavak.",
+          "de": "Gut: Du vermeidest unsicheres Fangen, gezieltes Abwehren weg von den Angreifern kontrolliert die Folgeaktion aber besser."
         }
       },
       {
