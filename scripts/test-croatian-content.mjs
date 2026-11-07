@@ -19,6 +19,8 @@ import { createRuntime } from './lib/localization-test-runtime.mjs';
 // 2026-11-07: approved copy revisions in 13 pivot scenarios, 45 text fields.
 // test-pivot-copy-revisions.mjs verifies the exact delta against 1c29992,
 // source parity, unchanged scoring/metadata and 679 untouched scenarios.
+// Five approved coach clarity revisions: test-coach-copy-revisions.mjs checks
+// 15 localized fields against 357bc69, 65 untouched coaches and unchanged players.
 const fixtures = JSON.parse(readFileSync(new URL('./fixtures/croatian-content-invariants.json', import.meta.url)));
 const omitCroatian = value => Array.isArray(value) ? value.map(omitCroatian)
   : value && typeof value === 'object' ? Object.fromEntries(Object.entries(value)

@@ -1230,9 +1230,9 @@
       {
         "quality": "good",
         "text": {
-          "en": "Place the central defender in front of the pivot if the catch can be denied and the pass behind is covered",
-          "hr": "Postavi središnjeg ispred pivota ako može zatvoriti prijem i ima osigurano dodavanje iza leđa",
-          "de": "Stelle den zentralen Verteidiger vor den Kreisläufer, wenn er die Annahme verhindern kann und der Pass hinter seinen Rücken abgesichert ist"
+          "en": "Place the central defender in front of the pivot only if he can deny the catch and a teammate covers the space behind him and the lob pass to the pivot",
+          "hr": "Postavi središnjeg braniča ispred pivota samo ako može zatvoriti prijem, a suigrač pokriva prostor iza njega i dodavanje pivotu preko obrane",
+          "de": "Den zentralen Verteidiger nur dann vor den Kreisläufer stellen, wenn er die Annahme verhindern kann und ein Mitspieler den Raum hinter ihm sowie das Zuspiel über die Abwehr zum Kreis absichert"
         },
         "feedback": {
           "en": "Acceptable when ball position and help support it. Full fronting is not safe in every situation.",
@@ -1750,9 +1750,9 @@
       "3-5"
     ],
     "situation": {
-      "en": "In your U13 open 3:3 defence, all three front defenders follow the ball. Two defenders repeatedly end up on the same attacker while the far backcourt player receives alone.",
-      "hr": "U otvorenoj obrani 3:3 vaše U13 ekipe sva tri prednja braniča prate loptu. Dvojica se više puta nađu uz istog napadača, a daleki vanjski prima loptu sam.",
-      "de": "In der offenen 3:3-Abwehr eurer U13 folgen alle drei vorderen Verteidiger dem Ball. Zwei stehen wiederholt beim selben Angreifer, während der ferne Rückraum frei fängt."
+      "en": "During a training session with your U13 team, you are practising an open 3:3 defence. All three front defenders follow the ball. Two repeatedly end up on the same attacker while the far backcourt player receives alone.",
+      "hr": "Na treningu vaše U13 ekipe uvježbavate otvorenu obranu 3:3. Sva tri prednja braniča prate loptu. Dvojica se više puta nađu uz istog napadača, a daleki vanjski prima loptu sam.",
+      "de": "Im Training eurer U13 übt ihr eine offene 3:3-Abwehr. Alle drei vorderen Verteidiger folgen dem Ball. Zwei stehen wiederholt beim selben Angreifer, während der ferne Rückraum frei fängt."
     },
     "question": {
       "en": "What is the simplest useful spacing correction?",
@@ -4131,9 +4131,9 @@
       {
         "quality": "optimal",
         "text": {
-          "en": "In 3v3, require the half-defender to call the handover before the pivot crosses the body line; count the defensive stop only when the call precedes the movement",
-          "hr": "U igri 3 na 3 traži da polubranitelj najavi predaju prije nego što pivot prijeđe liniju njegova tijela; obrambeni uspjeh vrijedi samo ako je poziv došao prije kretanja",
-          "de": "Im 3 gegen 3 muss der Halbverteidiger die Übergabe rufen, bevor der Kreisläufer seine Körperlinie kreuzt; der Abwehrstopp zählt nur bei frühem Ruf"
+          "en": "In 3v3, require the half defender to call the handover as the pivot approaches the neighbouring defensive zone, before the pivot crosses the defender’s body line; award the defensive point only if the call is timely and the teammate confirms taking over",
+          "hr": "U igri 3 na 3 traži da polubranitelj najavi predaju dok se pivot približava susjednom obrambenom prostoru, prije nego što prijeđe liniju njegova tijela; bod za obranu vrijedi samo ako je poziv stigao na vrijeme i suigrač potvrdio preuzimanje",
+          "de": "Im 3 gegen 3 soll der Halbverteidiger die Übergabe ankündigen, sobald sich der Kreisläufer dem benachbarten Abwehrraum nähert, bevor er die Körperlinie des Verteidigers kreuzt; der Abwehrpunkt zählt nur bei rechtzeitigem Ruf und bestätigter Übernahme durch den Mitspieler"
         },
         "feedback": {
           "en": "The desired words are tied to an observable moment and rewarded inside play.",
@@ -4575,9 +4575,9 @@
       "6-10"
     ],
     "situation": {
-      "en": "Across three matches, the opponent starts in 5:1 after scoring but drops into 6:0 after a save or technical error. You have 90 seconds for the pre-match briefing.",
-      "hr": "U tri utakmice protivnik nakon postignutog pogotka postavlja 5:1, a nakon obrane vratara ili tehničke pogreške povlači se u 6:0. Za uputu prije utakmice imaš 90 sekundi.",
-      "de": "In drei Spielen stellt der Gegner nach eigenem Tor auf 5:1, nach Parade oder technischem Fehler fällt er ins 6:0 zurück. Du hast 90 Sekunden für die Spielbesprechung."
+      "en": "Across three analysed matches, the opponent sets up in 5:1 after scoring. When it loses possession because the other team’s goalkeeper saves and holds its shot, or because of its own technical error, it retreats into 6:0. You have 90 seconds for the pre-match briefing.",
+      "hr": "U tri analizirane utakmice protivnik nakon vlastitog pogotka postavlja obranu 5:1. Kada izgubi posjed jer mu suparnički vratar obrani i uhvati šut ili zbog vlastite tehničke pogreške, povlači se u 6:0. Za uputu prije utakmice imaš 90 sekundi.",
+      "de": "In drei analysierten Spielen stellt der Gegner nach einem eigenen Tor eine 5:1-Abwehr. Verliert er den Ball, weil der Torwart der anderen Mannschaft seinen Wurf hält und sichert oder weil ihm ein technischer Fehler unterläuft, zieht er sich ins 6:0 zurück. Du hast 90 Sekunden für die Spielbesprechung."
     },
     "question": {
       "en": "What should the briefing contain?",
@@ -5411,9 +5411,9 @@
       {
         "quality": "optimal",
         "text": {
-          "en": "Separate patterns by defensive structure and score state, weight the recent 5:1 match for your planned defence, and mark any conclusion supported only by the four wins",
-          "hr": "Odvoji obrasce prema obrambenom sustavu i stanju rezultata, daj veću važnost nedavnoj utakmici protiv 5:1 jer planirate takvu obranu i označi svaki zaključak koji podupiru samo četiri pobjede",
-          "de": "Muster nach Abwehrstruktur und Spielstand trennen, das jüngste 5:1-Spiel für eure geplante Abwehr stärker gewichten und Schlüsse markieren, die nur von den vier Siegen getragen werden"
+          "en": "Separate patterns by defensive structure and score state, assess each recording’s relevance to the next match plan, and flag conclusions based only on wins or on the single match against 5:1",
+          "hr": "Odvoji obrasce prema obrambenom sustavu i stanju rezultata, procijeni važnost svake snimke prema planu sljedeće utakmice i označi zaključke koji se temelje samo na pobjedama ili samo na jednoj utakmici protiv 5:1",
+          "de": "Muster nach Abwehrsystem und Spielstand trennen, die Bedeutung jeder Aufnahme für den nächsten Spielplan prüfen und Schlüsse kennzeichnen, die nur auf Siegen oder auf dem einzigen Spiel gegen 5:1 beruhen"
         },
         "feedback": {
           "en": "The report matches evidence to the upcoming context and exposes weak confidence.",
