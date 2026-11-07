@@ -5,6 +5,7 @@ import { revisions, english, german } from './gk-first-15-hr-revisions.mjs';
 import { GOALKEEPER_GOLD_PILOT_10 } from './scenario-bank/data/goalkeeper-gold-pilot-10.mjs';
 import { GOALKEEPER_GOLD_BATCH_A_15 } from './scenario-bank/data/goalkeeper-gold-batch-a-15.mjs';
 import { remaining } from './gk-remaining-60-revisions.mjs';
+import { applyPivotCopyRevisions } from './scenario-bank/data/pivot-copy-revisions.mjs';
 import { GOALKEEPER_GOLD_75 } from './scenario-bank/data/goalkeeper-gold-75.mjs';
 
 const file = 'content/scenario-bank/scenarios.json';
@@ -39,5 +40,6 @@ for (const [id, texts, feedbacks] of remaining) {
     assert.equal(source.whyCorrectOverSecondBest[lang], feedbacks[i]);
   });
 }
-assert.deepEqual(actual, expected, 'Only the 450 reviewed answer fields may change');
-console.log('PASS: 75 answer revisions in three languages match source; 617 other scenarios, scores, minutes and scoring unchanged.');
+applyPivotCopyRevisions(expected);
+assert.deepEqual(actual, expected, 'Only reviewed goalkeeper and separately tested pivot revisions may change');
+console.log('PASS: 75 goalkeeper answer revisions in three languages match source; later pivot revisions explicitly accounted for; scoring unchanged.');

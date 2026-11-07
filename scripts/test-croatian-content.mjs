@@ -16,6 +16,9 @@ import { createRuntime } from './lib/localization-test-runtime.mjs';
 // 2026-11-04: all 75 goalkeeper second answers revised in HR/EN/DE.
 // test-gk-first-15-hr.mjs verifies exactly 450 changed text fields against
 // 64e520c, unchanged scoring/metadata and the 617 untouched scenarios.
+// 2026-11-07: approved copy revisions in 13 pivot scenarios, 45 text fields.
+// test-pivot-copy-revisions.mjs verifies the exact delta against 1c29992,
+// source parity, unchanged scoring/metadata and 679 untouched scenarios.
 const fixtures = JSON.parse(readFileSync(new URL('./fixtures/croatian-content-invariants.json', import.meta.url)));
 const omitCroatian = value => Array.isArray(value) ? value.map(omitCroatian)
   : value && typeof value === 'object' ? Object.fromEntries(Object.entries(value)

@@ -4,6 +4,7 @@ import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { revisions, english, german } from './gk-first-15-hr-revisions.mjs';
 import { remaining } from './gk-remaining-60-revisions.mjs';
+import { applyPivotCopyRevisions } from './scenario-bank/data/pivot-copy-revisions.mjs';
 
 const file = 'content/scenario-bank/scenarios.json';
 const baseline = JSON.parse(execFileSync('git', ['show', '1de0687bb0d5f9f106c82ba8db37774033d125c9:' + file], { maxBuffer: 20 * 1024 * 1024 }));
@@ -53,6 +54,7 @@ if (process.argv.includes('--apply')) {
       row.answers[1].feedback[lang] = ({ hr: 'Dobro: ', en: 'Good: ', de: 'Gut: ' }[lang]) + feedbacks[i];
     });
   }
-  assert.deepEqual(current, expected, 'Only the reviewed score, phase and goalkeeper text corrections are permitted');
+  applyPivotCopyRevisions(expected);
+  assert.deepEqual(current, expected, 'Only reviewed score, phase, goalkeeper and pivot text corrections are permitted');
 }
 console.log('PASS: 52 score corrections and the explicitly reviewed goalkeeper copy; all IDs, minutes and goal differences preserved');

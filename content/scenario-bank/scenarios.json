@@ -53015,7 +53015,7 @@
     },
     "question": {
       "en": "How do you seal so the left back can actually feed you?",
-      "hr": "Kako zatvaraš da ti lijevi vanjski stvarno može dodati?",
+      "hr": "Kako se postavljaš da ti lijevi vanjski može sigurno dodati?",
       "de": "Wie sperrst du, damit der linke Rückraum dich wirklich anspielen kann?"
     },
     "answers": [
@@ -53212,13 +53212,13 @@
     "score": "12:12",
     "defensiveSystem": "6-0",
     "situation": {
-      "en": "Tied 12:12 at 23'. The centre back holds the ball. Your defender fronts you on the ball side with one arm in the direct passing lane. His lead foot is high, leaving a small pocket behind him toward the near post. You still have hip contact and the centre back is preparing a bounce pass.",
-      "hr": "Neriješeno je 12:12 u 23. minuti. Srednji vanjski drži loptu. Tvoj branič igra ispred tebe sa strane lopte i jednom rukom zatvara izravnu liniju dodavanja. Prednja noga mu je visoko pa iza njega prema bližoj stativi ostaje mali prostor. Još držiš kontakt kukom, a srednji vanjski priprema odbijenu loptu.",
-      "de": "Unentschieden 12:12 in Minute 23. Der Rückraum Mitte hält den Ball. Dein Verteidiger frontet dich auf der Ballseite und sperrt mit einem Arm den direkten Passweg. Sein vorderer Fuß steht hoch; hinter ihm zum nahen Pfosten bleibt eine kleine Tasche. Du hältst Hüftkontakt und der Passgeber bereitet den Bodenpass vor."
+      "en": "Tied 12:12 at 23 minutes. The centre back holds the ball. Your defender stands in front of you on the ball side, with one arm blocking the direct passing lane. His front foot is advanced toward the passer, leaving space behind it for a bounce pass toward the near post. You remain beside his hip and the centre back is preparing that pass.",
+      "hr": "Neriješeno je 12:12 u 23. minuti. Srednji vanjski drži loptu. Tvoj branič stoji ispred tebe sa strane lopte i jednom rukom zatvara izravnu liniju dodavanja. Prednjom nogom iskoračio je prema dodavaču pa iza nje ostaje prostor za dodavanje od poda prema bližoj vratnici. Još si uz njegov kuk, a srednji vanjski priprema takvo dodavanje.",
+      "de": "Unentschieden 12:12 in Minute 23. Rückraum Mitte hält den Ball. Dein Verteidiger steht ballseitig vor dir und sperrt mit einem Arm den direkten Passweg. Sein vorderer Fuß ist zum Passgeber vorgeschoben. Dahinter bleibt Raum für einen Bodenpass zum nahen Pfosten. Du stehst weiterhin an seiner Hüfte, und Rückraum Mitte bereitet diesen Pass vor."
     },
     "question": {
       "en": "How do you present for the bounce pass?",
-      "hr": "Kako se nudiš za odbijenu loptu?",
+      "hr": "Kako se nudiš za dodavanje od poda?",
       "de": "Wie bietest du dich für den Bodenpass an?"
     },
     "answers": [
@@ -53239,7 +53239,7 @@
         "quality": "good",
         "text": {
           "en": "Release back to nine metres only if the bounce lane closes before the pass starts",
-          "hr": "Izađi prema devet metara samo ako se linija odbijene lopte zatvori prije početka dodavanja",
+          "hr": "Izađi prema devet metara samo ako se putanja dodavanja od poda zatvori prije početka dodavanja",
           "de": "Nur zu neun Metern lösen, wenn der Bodenpassweg vor Passbeginn schließt"
         },
         "feedback": {
@@ -53440,14 +53440,14 @@
       {
         "quality": "good",
         "text": {
-          "en": "Seal a back-line defender only after the centre back has received in that central pocket",
-          "hr": "Zatvori braniča stražnje linije tek nakon što srednji vanjski primi u tom središnjem prostoru",
-          "de": "Einen Verteidiger der hinteren Linie erst sperren, nachdem der Rückraum im zentralen Raum angespielt wurde"
+          "en": "Occupy the central space behind the advanced defender, but remain facing the back line",
+          "hr": "Zauzmi središnji prostor iza isturenog braniča, ali ostani okrenut prema stražnjoj liniji",
+          "de": "Den zentralen Raum hinter dem Vorgezogenen besetzen, aber zur hinteren Abwehrlinie ausgerichtet bleiben"
         },
         "feedback": {
-          "en": "Good as the next action; first someone must occupy the open pocket.",
-          "hr": "Dobro kao sljedeća akcija; prvo netko mora zauzeti otvoreni prostor.",
-          "de": "Gut als Folgeaktion; zuerst muss jemand den offenen Raum besetzen."
+          "en": "Good: you choose the open space, but must open toward the passer and show your hands for a secure catch.",
+          "hr": "Dobro: biraš slobodan prostor, ali moraš se otvoriti prema dodavaču i pokazati ruke za siguran prijem.",
+          "de": "Gut: Du wählst den freien Raum, musst dich aber zum Passgeber öffnen und die Hände für einen sicheren Fang anbieten."
         }
       },
       {
@@ -53629,9 +53629,9 @@
       {
         "quality": "optimal",
         "text": {
-          "en": "Move to the left middle gap and keep two-gap spacing so each pivot binds a different defender",
-          "hr": "Pomakni se u lijevi središnji prostor i drži razmak od dva prostora da svaki pivot veže drugog braniča",
-          "de": "In die linke Mittellücke gehen und zwei Lücken Abstand halten, damit jeder Kreis einen anderen Verteidiger bindet"
+          "en": "Occupy the left central space, separate from the other pivot, so each of you occupies a different defender",
+          "hr": "Zauzmi lijevi središnji prostor, odvojeno od drugog pivota, tako da svaki od vas veže drugog braniča",
+          "de": "Den linken zentralen Raum getrennt vom anderen Kreisläufer besetzen, sodass jeder einen anderen Verteidiger bindet"
         },
         "feedback": {
           "en": "Correct — two pivots create value by stretching two defenders, not sharing one.",
@@ -53680,9 +53680,9 @@
       }
     ],
     "explanation": {
-      "en": "In 7v6 the first spacing rule is separate defenders. If the second pivot owns the right middle gap, hold the left middle gap before reversal. Same-side stacking is only for a called double screen.",
-      "hr": "U 7 na 6 prvo pravilo razmaka je vezati različite braniče. Ako drugi pivot drži desni središnji prostor, ti prije promjene strane drži lijevi. Slaganje na istoj strani vrijedi samo za dogovoreni dvostruki blok.",
-      "de": "Im 7 gegen 6 lautet die erste Abstandsregel: verschiedene Verteidiger binden. Besetzt der zweite Kreis rechts, hältst du vor der Verlagerung die linke Mittellücke. Gleichseitiges Stapeln gilt nur für eine angesagte Doppelsperre."
+      "en": "Here the other pivot already occupies the right central space. Take the left space before the reversal so one defender cannot control both of you. There is no fixed two-gap distance: spacing depends on the defenders and the agreed play.",
+      "hr": "U ovoj situaciji drugi pivot već zauzima desni središnji prostor. Prije promjene strane zauzmi lijevi kako jedan branič ne bi mogao kontrolirati obojicu. Ne postoji zadani razmak od dva prostora; položaj treba prilagoditi rasporedu braniča i dogovorenoj akciji.",
+      "de": "Hier besetzt der andere Kreisläufer bereits den rechten zentralen Raum. Besetze vor der Verlagerung den linken, damit ein Verteidiger nicht beide kontrolliert. Es gibt keinen festen Abstand von zwei Lücken: Der Abstand richtet sich nach den Verteidigern und der vereinbarten Aktion."
     },
     "whyCorrectOverSecondBest": {
       "en": "A preserves the base 7v6 overload; B needs a specific double-screen call that is absent.",
@@ -54580,7 +54580,7 @@
         "quality": "poor",
         "text": {
           "en": "Grab the central defender so the wing can run free",
-          "hr": "Uhvatiti središnjeg braniča da krilo može slobodno proći",
+          "hr": "Uhvati središnjeg braniča da krilo može slobodno proći",
           "de": "Den zentralen Verteidiger festhalten, damit der Außen frei läuft"
         },
         "feedback": {
@@ -54641,9 +54641,9 @@
       {
         "quality": "optimal",
         "text": {
-          "en": "Arrive one beat early, set both feet and hold the inside shoulder before the crossover",
-          "hr": "Stigni trenutak ranije, postavi obje noge i drži unutarnje rame prije križanja",
-          "de": "Einen Takt früh ankommen, beide Füße setzen und die innere Schulter vor dem Kreuzen halten"
+          "en": "Arrive before the crossover and establish a stable position beside the defender’s inside shoulder without holding or pushing",
+          "hr": "Stigni prije križanja i zauzmi stabilan položaj uz unutarnje rame braniča, bez hvatanja ili guranja",
+          "de": "Vor dem Kreuzen eine stabile Position neben der inneren Schulter des Verteidigers einnehmen, ohne ihn zu halten oder zu schieben"
         },
         "feedback": {
           "en": "Correct — the back changes direction off a screen that already exists.",
@@ -55357,14 +55357,14 @@
       {
         "quality": "good",
         "text": {
-          "en": "Finish only if the second defender slips and leaves a clean shoulder before contact",
-          "hr": "Završi samo ako se drugi branič posklizne i prije kontakta ostavi čisto rame",
-          "de": "Nur abschließen, wenn der zweite Verteidiger rutscht und vor Kontakt eine freie Schulter lässt"
+          "en": "Protect the ball high and look for another open passing lane",
+          "hr": "Zaštiti loptu visoko i potraži drugu slobodnu liniju dodavanja",
+          "de": "Den Ball hoch schützen und einen anderen freien Passweg suchen"
         },
         "feedback": {
-          "en": "Good if the double fails; here it is closing correctly.",
-          "hr": "Dobro ako udvajanje ne uspije; ovdje se pravilno zatvara.",
-          "de": "Gut, wenn die Doppelung scheitert; hier schließt sie korrekt."
+          "en": "Good: you keep the ball away from the defenders’ hands, but searching for another option delays the already visible short pass to the centre back.",
+          "hr": "Dobro: ne spuštaš loptu među ruke braniča, ali traženjem druge opcije propuštaš već vidljivo kratko dodavanje srednjem vanjskom.",
+          "de": "Gut: Du hältst den Ball von den Händen der Verteidiger fern, verzögerst durch die Suche aber den bereits sichtbaren kurzen Pass zu Rückraum Mitte."
         }
       },
       {
@@ -56383,7 +56383,7 @@
         "quality": "risky",
         "text": {
           "en": "Call louder for a bounce pass through both defenders",
-          "hr": "Glasnije traži odbijenu loptu kroz oba braniča",
+          "hr": "Glasnije traži dodavanje od poda kroz oba braniča",
           "de": "Lauter den Bodenpass durch beide Verteidiger fordern"
         },
         "feedback": {
@@ -56472,9 +56472,9 @@
       {
         "quality": "good",
         "text": {
-          "en": "Slip to the open goal line if the rotator stops outside your screen",
-          "hr": "Otklizaj prema otvorenoj gol-liniji ako se rotator zaustavi izvan bloka",
-          "de": "Zur offenen Torraumlinie abrollen, wenn der Rotierer vor der Sperre stoppt"
+          "en": "Release toward the free space outside the six-metre line if the recovering defender stops before your screen",
+          "hr": "Odvoji se prema slobodnom prostoru uz crtu šest metara ako se branič koji dolazi u pomoć zaustavi prije bloka",
+          "de": "In den freien Raum außerhalb der Sechsmeterlinie lösen, wenn der helfende Verteidiger vor der Sperre stoppt"
         },
         "feedback": {
           "en": "Good reaction; his stop keeps the gap open.",
@@ -56589,7 +56589,7 @@
         "quality": "risky",
         "text": {
           "en": "Demand a bounce pass between both middles",
-          "hr": "Traži odbijenu loptu između oba srednja",
+          "hr": "Traži dodavanje od poda između oba srednja braniča",
           "de": "Einen Bodenpass zwischen beiden Mittelblockspielern fordern"
         },
         "feedback": {
@@ -58071,9 +58071,9 @@
     "minute": 51,
     "score": "25:26",
     "situation": {
-      "en": "You trail 25:26 at 51'. A loose ball rolls two metres from you after the turnover. Your centre back is already goal-side and calls that he owns the middle. The opponent receiving the outlet faces his own goal and needs one touch to turn.",
-      "hr": "U 51. minuti gubite 25:26. Nakon izgubljene lopte ona se kotrlja dva metra od tebe. Srednji vanjski već je bliže vašem golu i javlja da pokriva sredinu. Protivnik koji prima prvo dodavanje okrenut je prema vlastitom golu i treba se okrenuti prije nastavka napada.",
-      "de": "Ihr liegt 25:26 in Minute 51 zurück. Nach Ballverlust rollt ein freier Ball zwei Meter von dir. Euer Rückraum Mitte steht bereits torseitig und ruft, dass er die Mitte besitzt. Der gegnerische Empfänger schaut zum eigenen Tor und braucht eine Berührung zum Drehen."
+      "en": "You trail 25:26 in minute 51. After your turnover, an opponent receives the first short pass two metres from you. He faces his own goal and has not yet turned to play forward. Your centre back is already nearer your goal and confirms that he covers the middle. You can briefly pressure the receiver without leaving the central lane unprotected.",
+      "hr": "U 51. minuti gubite 25:26. Nakon vaše izgubljene lopte protivnik prima prvo kratko dodavanje dva metra od tebe. Okrenut je prema vlastitom golu i još se nije okrenuo za igru naprijed. Tvoj srednji vanjski već je bliže vašem golu i potvrđuje da pokriva sredinu. Možeš kratko pritisnuti primatelja bez napuštanja nepokrivenog središnjeg koridora.",
+      "de": "Ihr liegt 25:26 in Minute 51 zurück. Nach eurem Ballverlust erhält ein Gegner zwei Meter von dir entfernt den ersten kurzen Pass. Er schaut zum eigenen Tor und hat sich noch nicht zum Spiel nach vorn gedreht. Euer Rückraum Mitte steht bereits näher an eurem Tor und bestätigt die Mittelsicherung. Du kannst den Empfänger kurz unter Druck setzen, ohne einen ungesicherten zentralen Korridor zu hinterlassen."
     },
     "question": {
       "en": "Is this a counterpress moment?",
@@ -58084,9 +58084,9 @@
       {
         "quality": "optimal",
         "text": {
-          "en": "Attack the loose ball or receiver for one beat, then recover if he secures and turns",
-          "hr": "Napadni slobodnu loptu ili primatelja jedan trenutak pa se vrati ako je osigura i okrene se",
-          "de": "Den freien Ball oder Empfänger für einen Moment angreifen und bei Sicherung und Drehung zurückfallen"
+          "en": "Briefly pressure the receiver without illegal contact; recover as soon as he turns to play forward",
+          "hr": "Kratko pritisni primatelja bez nedopuštenog kontakta; kreni u povratak čim se okrene za igru naprijed",
+          "de": "Den Empfänger kurz ohne regelwidrigen Kontakt unter Druck setzen; zurücklaufen, sobald er sich zum Spiel nach vorn dreht"
         },
         "feedback": {
           "en": "Correct — cover owns the middle and the receiver cannot play forward yet.",
@@ -58135,9 +58135,9 @@
       }
     ],
     "explanation": {
-      "en": "Counterpress is conditional: nearby ball, closed receiver and confirmed middle cover. Press for one beat; once the opponent can play forward, recover.",
-      "hr": "Protupresing je uvjetovan: bliska lopta, zatvoren primatelj i potvrđeno pokriće sredine. Pritisni jedan trenutak; čim protivnik može igrati naprijed, vrati se.",
-      "de": "Gegenpressing ist bedingt: naher Ball, geschlossener Empfänger und bestätigte Mittelsicherung. Einen Moment pressen; sobald Vorwärtsspiel möglich ist, zurückfallen."
+      "en": "Here the receiver is nearby and faces his own goal, with confirmed cover in the middle. That permits brief pressure on the receiver. Once he turns to play forward or central cover is lost, stop pressing and recover.",
+      "hr": "Ovdje je primatelj blizu, okrenut vlastitom golu, a sredina je potvrđeno pokrivena. To omogućuje kratak pritisak na primatelja. Čim se okrene za igru naprijed ili se izgubi pokriće sredine, prekini pritisak i kreni u povratak.",
+      "de": "Hier steht der Empfänger nahe und mit Blick zum eigenen Tor; die Mitte ist bestätigt gesichert. Das ermöglicht kurzen Druck auf den Empfänger. Sobald er sich nach vorn dreht oder die Mittelsicherung verloren geht, das Pressing beenden und zurücklaufen."
     },
     "whyCorrectOverSecondBest": {
       "en": "A uses all three live conditions; B becomes correct only if middle cover disappears.",
@@ -58404,7 +58404,7 @@
         "quality": "good",
         "text": {
           "en": "Step to the ball only if the front defender is beaten and calls for help",
-          "hr": "Izađi na loptu samo ako je prednji branič prošao i traži pomoć",
+          "hr": "Izađi na igrača s loptom samo ako on prođe prednjeg braniča, a branič pozove pomoć",
           "de": "Nur zum Ball treten, wenn der Vordere geschlagen ist und Hilfe ruft"
         },
         "feedback": {
@@ -58442,7 +58442,7 @@
     ],
     "explanation": {
       "en": "The back central defender protects the space created by high pressure. Own the pocket and the opposing pivot until the front line is actually beaten.",
-      "hr": "Stražnji središnji branič štiti prostor nastao visokim pritiskom. Kontroliraj prostor i protivničkog pivota dok prednja linija stvarno ne bude prošla.",
+      "hr": "Stražnji središnji branič štiti prostor iza visoko postavljene obrane. Kontroliraj taj prostor i protivničkog pivota dok prednja linija zadržava igrača s loptom. Na stvarni prolazak reagiraj uz dogovor o preuzimanju pivota.",
       "de": "Der hintere zentrale Verteidiger schützt den Raum hinter dem hohen Druck. Raum und gegnerischen Kreis halten, bis die Front wirklich geschlagen ist."
     },
     "whyCorrectOverSecondBest": {
@@ -58543,7 +58543,7 @@
     ],
     "explanation": {
       "en": "Legal pivot defence starts with early feet and a compact frame. Win the line, stay balanced and hand over when the attacker leaves your legal space.",
-      "hr": "Legalna obrana pivota počinje ranim nogama i kompaktnim okvirom. Osvoji liniju, ostani u ravnoteži i predaj kad napadač izađe iz tvog legalnog prostora.",
+      "hr": "Dopuštena obrana pivota počinje pravodobnim radom nogu. Zauzmi putanju prije kontakta, drži savijene ruke uz tijelo i ostani u ravnoteži, bez hvatanja ili guranja. Dogovori predaju kada napadač izađe iz prostora koji možeš kontrolirati.",
       "de": "Legale Kreisabwehr beginnt mit frühen Füßen und kompaktem Rahmen. Linie gewinnen, stabil bleiben und übergeben, wenn der Angreifer den legalen Raum verlässt."
     },
     "whyCorrectOverSecondBest": {
