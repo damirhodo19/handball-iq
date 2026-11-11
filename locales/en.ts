@@ -770,6 +770,7 @@ export const en: TranslationDict = {
   'coach.daily.18': 'Make yourself large and hold your shape on wing shots.',
   'coach.daily.19': 'Advance with control — five metres, then set your position.',
   'dev.rec.focusCategory': 'Focus on {category} scenarios ({accuracy}% accuracy).',
+  'dev.rec.completeWeeklyFocus': 'Complete the weekly training focus: {focus}.',
   'dev.rec.formation': 'Practice reading {formation} formations.',
   'dev.rec.slowReads': 'Work on faster first reads — commit after one scan, not two.',
   'dev.rec.repeatedMistake': 'Review "{scenario}" situations — repeated mistakes detected.',

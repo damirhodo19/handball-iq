@@ -1,4 +1,5 @@
 import type { SupportedLanguage } from '@/locales';
+import { DEFAULT_SESSION_LENGTH } from '@/lib/development/session-config';
 import type { HandballPosition } from '@/lib/positions';
 import { getScenarioCategories, getDailySession } from '@/lib/positions';
 import type { UserProfile } from '@/lib/storage';
@@ -304,7 +305,9 @@ export function resolveContent(input: ResolverInput = {}): ContentResolution {
     recommendedSubtitleKey: isCoachMode
       ? 'home.rec.coach.subtitle'
       : load.labelKey,
-    recommendedCount: recommended.length || load.scenarioCount,
+    recommendedCount: isCoachMode
+      ? recommended.length || load.scenarioCount
+      : Math.min(recommended.length || DEFAULT_SESSION_LENGTH, DEFAULT_SESSION_LENGTH),
     categories: position ? getScenarioCategories(position) : [],
     dailySession: position ? getDailySession(position) : null,
     scenarioIds: recommended.map((s) => s.id),

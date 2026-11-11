@@ -105,6 +105,7 @@
     "test:goalkeeper-context-copy": "node scripts/test-gk-first-15-hr.mjs",
     "test:pivot-context-copy": "node scripts/test-pivot-copy-revisions.mjs",
     "test:coach-context-copy": "node scripts/test-coach-copy-revisions.mjs",
+    "test:player-ui-copy": "node scripts/test-player-ui-copy.mjs",
     "test:localization": "node scripts/test-localization.mjs && node scripts/test-localization-render.mjs"
   },
   "dependencies": {

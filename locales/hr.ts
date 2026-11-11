@@ -749,6 +749,7 @@ export const hr: TranslationDict = {
   'coach.daily.18': "Pri šutu s krila pokrij što više gola i zadrži stabilan položaj.",
   'coach.daily.19': "Kontrolirano izađi na pet metara, zatim se postavi.",
   'dev.rec.focusCategory': "Vježbaj situacije iz kategorije {category} (točnost: {accuracy} %).",
+  'dev.rec.completeWeeklyFocus': 'Dovrši tjedni trening s fokusom: {focus}.',
   'dev.rec.formation': 'Vježbaj čitanje formacije {formation}.',
   'dev.rec.slowReads': "Brže procijeni igru: pregledaj raspored i odluči bez nepotrebnog ponavljanja procjene.",
   'dev.rec.repeatedMistake': "Ponovi situacije „{scenario}” jer se u njima pogreške ponavljaju.",

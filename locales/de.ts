@@ -749,6 +749,7 @@ export const de: TranslationDict = {
   'coach.daily.18': 'Mach dich groß und halte die Form bei Außenwürfen.',
   'coach.daily.19': 'Kontrolliert herauskommen — fünf Meter, dann Position setzen.',
   'dev.rec.focusCategory': 'Fokus auf {category}-Situationen ({accuracy}% Trefferquote).',
+  'dev.rec.completeWeeklyFocus': 'Absolviere das Wochentraining mit dem Schwerpunkt: {focus}.',
   'dev.rec.formation': 'Übe das Lesen der {formation}-Formation.',
   'dev.rec.slowReads': 'Arbeite an schnellerem Erstlesen — entscheide nach einem Scan, nicht zwei.',
   'dev.rec.repeatedMistake': 'Wiederhole "{scenario}"-Situationen — wiederholte Fehler erkannt.',

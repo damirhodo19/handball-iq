@@ -2,7 +2,7 @@ import { DEFAULT_SESSION_LENGTH } from '@/lib/development/session-config';
 import { getAllScenarios } from '@/lib/scenario-bank';
 import { SupportedLanguage } from '@/locales';
 import { scenarioTextDe, scenarioTextHr } from '@/locales/scenario-text';
-import { translatePlayerType, translateSkill, translatePosition, translateCategory, translateDefensiveSystem, TFunc } from '@/lib/translations';
+import { translatePlayerType, translateSkill, translatePosition, translateCategory, translateDefensiveSystem, translateFormation, TFunc } from '@/lib/translations';
 import { normalizeSupportedLanguage } from '@/lib/locale';
 import { createTranslator } from '@/lib/locale-text';
 import { SESSION_RESULTS } from '@/lib/scenarios';
@@ -90,6 +90,28 @@ export function localizeContent(text: string, lang: SupportedLanguage, t?: TFunc
   const keyed = t(text);
   if (keyed !== text) return keyed;
 
+  // Older saved reports contain English sentences with dynamic metric IDs.
+  // Translate at display time without rewriting the user's stored report.
+  const skillRecommendation = text.match(/^(?:Strengthen (.+)|Focus on (.+) scenarios) \((\d+(?:\.\d+)?)% accuracy\)\.$/);
+  if (skillRecommendation) return t('dev.rec.focusCategory', {
+    category: translateSkill(skillRecommendation[1] ?? skillRecommendation[2], t),
+    accuracy: skillRecommendation[3],
+  });
+  const formationRecommendation = text.match(/^Practice reading (.+) formations\.$/);
+  if (formationRecommendation) return t('dev.rec.formation', {
+    formation: translateFormation(translateDefensiveSystem(formationRecommendation[1], t), t),
+  });
+  const mistakeRecommendation = text.match(/^Review "(.+)" situations — repeated mistakes detected\.$/);
+  if (mistakeRecommendation) return t('dev.rec.repeatedMistake', {
+    scenario: localizeContent(mistakeRecommendation[1], lang, t),
+  });
+  if (text === 'Work on faster first reads — commit after one scan, not two.') return t('dev.rec.slowReads');
+  if (text === 'Maintain consistency — rotate through advanced categories this week.') return t('dev.rec.maintainConsistency');
+  const weeklyRecommendation = text.match(/^Complete weekly day: (.+)\.$/);
+  if (weeklyRecommendation) return t('dev.rec.completeWeeklyFocus', {
+    focus: localizeContent(weeklyRecommendation[1], lang, t),
+  });
+
   if (t) {
     const asSkill = translateSkill(text, t);
     if (asSkill !== text) return asSkill;
@@ -97,7 +119,7 @@ export function localizeContent(text: string, lang: SupportedLanguage, t?: TFunc
     if (asType !== text) return asType;
     const asCategory = translateCategory(text, t);
     if (asCategory !== text) return asCategory;
-    const asFormation = translateDefensiveSystem(text, t);
+    const asFormation = translateFormation(translateDefensiveSystem(text, t), t);
     if (asFormation !== text) return asFormation;
   }
 
