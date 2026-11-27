@@ -6,6 +6,16 @@ const { localizeContent } = r.load('@/lib/content-localize');
 const { translateSkill, translateDay } = r.load('@/lib/translations');
 const { resolveContent } = r.load('@/lib/platform/content-resolver');
 const { DEFAULT_SESSION_LENGTH } = r.load('@/lib/development/session-config');
+const { resolveGreetingName } = r.load('@/lib/home-greeting');
+for (const [lang, coach, player] of [['hr', 'treneru', 'igraču'], ['en', 'Coach', 'Player'], ['de', 'Trainer', 'Spieler']]) {
+  const t = createTranslator(lang);
+  for (const mode of [true, false]) {
+    assert.equal(resolveGreetingName([undefined, null, '  '], mode, t), mode ? coach : player);
+    assert.equal(resolveGreetingName(['  Ana  ', 'Marko'], mode, t), 'Ana');
+    assert.equal(resolveGreetingName(['  ', ' Marko '], mode, t), 'Marko');
+    assert.ok(t('home.goodMorning', { name: resolveGreetingName([], mode, t) }).endsWith(mode ? coach : player));
+  }
+}
 for (const lang of ['hr', 'de']) {
   const t = createTranslator(lang);
   for (const skill of ['gameReading', 'pressureDecisions', 'shotSelection', 'breakthrough', 'defensiveReading', 'passing']) {

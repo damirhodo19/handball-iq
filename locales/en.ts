@@ -176,6 +176,8 @@ export const en: TranslationDict = {
 
   // ─── Home ───
   'home.goodMorning': 'Good morning, {name}',
+  'home.greetingCoach': 'Coach',
+  'home.greetingPlayer': 'Player',
   'home.goodAfternoon': 'Good afternoon, {name}',
   'home.goodEvening': 'Good evening, {name}',
   'home.mainFeature': 'MAIN FEATURE',

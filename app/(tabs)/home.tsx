@@ -59,6 +59,7 @@ import { useTabScreenBottomPadding } from '@/lib/layout';
 import { fetchTeamNotificationCounts } from '@/lib/team-platform/notifications';
 import { useActivePlayerPosition } from '@/hooks/useActivePlayerPosition';
 import { ActivePositionSelector } from '@/components/ActivePositionSelector';
+import { resolveGreetingName } from '@/lib/home-greeting';
 
 function getGreetingKey(): string {
   const hour = new Date().getHours();
@@ -190,11 +191,11 @@ export default function HomeScreen() {
     ? (testUser?.handball_iq_score ?? (stats.decisionScore || 0))
     : (authProfile?.handball_iq_score ?? (stats.decisionScore || 0)));
 
-  const playerName = isDevAuthenticated
-    ? (testUser?.name ?? t('role.player'))
-    : (authProfile?.display_name?.trim()
-      || safeProfile?.name?.trim()
-      || t('role.player'));
+  const greetingName = resolveGreetingName(
+    isDevAuthenticated ? [testUser?.name] : [authProfile?.display_name, safeProfile?.name],
+    isCoachMode,
+    t,
+  );
 
   const appRole = resolveAppRole(safeProfile);
   const showCoachDashboard = isCoachMode || appRole === 'coach' || appRole === 'player_coach';
@@ -274,7 +275,7 @@ export default function HomeScreen() {
         refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor={Colors.gold} />}
       >
         <Animated.View entering={FadeIn.duration(400)}>
-          <Text style={styles.greeting}>{t(getGreetingKey(), { name: playerName })}</Text>
+          <Text style={styles.greeting}>{t(getGreetingKey(), { name: greetingName })}</Text>
           <Text style={styles.greetingSub}>
             {isCoachMode ? t('coachHome.title') : positionLabel}
           </Text>

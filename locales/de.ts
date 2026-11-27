@@ -168,6 +168,8 @@ export const de: TranslationDict = {
 
   // ─── Home ───
   'home.goodMorning': 'Guten Morgen, {name}',
+  'home.greetingCoach': 'Trainer',
+  'home.greetingPlayer': 'Spieler',
   'home.goodAfternoon': 'Guten Tag, {name}',
   'home.goodEvening': 'Guten Abend, {name}',
   'home.mainFeature': 'HAUPTFUNKTION',
