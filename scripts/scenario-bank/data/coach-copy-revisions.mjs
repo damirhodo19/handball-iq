@@ -1,5 +1,10 @@
-// Five reviewed clarity corrections. IDs, grading and scenario metadata stay fixed.
+// Reviewed clarity corrections. IDs, grading and scenario metadata stay fixed.
 export const coachCopyRevisions = [
+  ['coach_gold_039', 'situation', {
+    hr: 'Na treningu vaša ekipa uspješno izvodi uvježbane akcije 6 na 5 protiv pet pasivnih braniča koji se uvijek pomiču na isti način. U utakmici napadači nastavljaju unaprijed zadanu akciju i kada obrana ranijim pomicanjem zatvori planirani prostor. Ne prilagođavaju odluku stvarnoj reakciji obrane.',
+    en: 'In training, your team successfully executes rehearsed 6v5 patterns against five passive defenders who always move in the same way. In matches, the attackers continue the planned pattern even when the defence shifts earlier and closes the intended space. They do not adapt their decision to the actual defensive response.',
+    de: 'Im Training führt eure Mannschaft eingeübte Abläufe mit sechs Angreifern gegen fünf passive Verteidiger erfolgreich aus, wobei sich die Verteidiger immer gleich bewegen. Im Spiel setzen die Angreifer den geplanten Ablauf fort, auch wenn die Abwehr früher verschiebt und den vorgesehenen Raum schließt. Sie passen ihre Entscheidung nicht an die tatsächliche Reaktion der Abwehr an.',
+  }],
   ['coach_gold_014', 'answers.1.text', {
     hr: 'Postavi središnjeg braniča ispred pivota samo ako može zatvoriti prijem, a suigrač pokriva prostor iza njega i dodavanje pivotu preko obrane',
     en: 'Place the central defender in front of the pivot only if he can deny the catch and a teammate covers the space behind him and the lob pass to the pivot',

@@ -11,10 +11,10 @@ const before = JSON.parse(previous(file));
 const actual = JSON.parse(readFileSync(file, 'utf8'));
 const expected = structuredClone(before);
 applyCoachCopyRevisions(expected);
-assert.deepEqual(actual, expected, 'Only the five approved coach text revisions are permitted');
+assert.deepEqual(actual, expected, 'Only the approved coach text revisions are permitted');
 assert.equal(actual.length, 70);
 const changedIds = new Set(coachCopyRevisions.map(([id]) => id));
-assert.equal(changedIds.size, 5);
+assert.equal(changedIds.size, 6);
 let fields = 0;
 for (const [id, path, values] of coachCopyRevisions) {
   const source = COACH_GOLD_70.find(row => row.id === id);
@@ -33,4 +33,8 @@ for (const row of actual) {
 }
 const playerBank = 'content/scenario-bank/scenarios.json';
 assert.equal(readFileSync(playerBank, 'utf8'), previous(playerBank), 'Player bank must remain byte-identical');
-console.log(`PASS: 5 coach scenarios, ${fields} localized text fields, 65 untouched scenarios; revised source parity, IDs and grading preserved; player bank unchanged`);
+const latest = JSON.parse(execFileSync('git', ['show', `803954721d6611dde3a4390f5b9149d186621a73:${file}`], { maxBuffer: 20 * 1024 * 1024 }).toString());
+const latestExpected = structuredClone(latest);
+latestExpected.find(row => row.id === 'coach_gold_039').situation = coachCopyRevisions.find(([id]) => id === 'coach_gold_039')[2];
+assert.deepEqual(actual, latestExpected, 'This revision must change only scenario 039 situation in three languages');
+console.log(`PASS: 6 coach scenarios, ${fields} localized text fields, 64 untouched scenarios; latest revision changes only 039 situation; revised source parity, IDs and grading preserved; player bank unchanged`);

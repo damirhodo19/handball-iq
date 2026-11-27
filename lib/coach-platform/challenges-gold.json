@@ -3478,9 +3478,9 @@
       "10+"
     ],
     "situation": {
-      "en": "Your team executes rehearsed 6v5 patterns without defenders, but in matches continues the first option even when the defence shifts early. The decisions do not transfer.",
-      "hr": "Vaša ekipa bez obrane točno izvodi uvježbane akcije 6 na 5, ali u utakmici nastavlja prvo rješenje i kada se obrana rano pomakne. Odluke se ne prenose u igru.",
-      "de": "Eure Mannschaft führt eingeübte 6-gegen-5-Folgen ohne Abwehr korrekt aus, setzt im Spiel aber die erste Option trotz früher Abwehrverschiebung fort. Die Entscheidungen übertragen sich nicht."
+      "en": "In training, your team successfully executes rehearsed 6v5 patterns against five passive defenders who always move in the same way. In matches, the attackers continue the planned pattern even when the defence shifts earlier and closes the intended space. They do not adapt their decision to the actual defensive response.",
+      "hr": "Na treningu vaša ekipa uspješno izvodi uvježbane akcije 6 na 5 protiv pet pasivnih braniča koji se uvijek pomiču na isti način. U utakmici napadači nastavljaju unaprijed zadanu akciju i kada obrana ranijim pomicanjem zatvori planirani prostor. Ne prilagođavaju odluku stvarnoj reakciji obrane.",
+      "de": "Im Training führt eure Mannschaft eingeübte Abläufe mit sechs Angreifern gegen fünf passive Verteidiger erfolgreich aus, wobei sich die Verteidiger immer gleich bewegen. Im Spiel setzen die Angreifer den geplanten Ablauf fort, auch wenn die Abwehr früher verschiebt und den vorgesehenen Raum schließt. Sie passen ihre Entscheidung nicht an die tatsächliche Reaktion der Abwehr an."
     },
     "question": {
       "en": "Which training progression improves transfer?",
