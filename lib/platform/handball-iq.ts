@@ -55,16 +55,20 @@ function eventAccuracy(events: DecisionEvent[], predicate: (e: DecisionEvent) =>
   return filtered.map((e) => (e.isCorrect ? 100 : 0));
 }
 
+function validScore(n: number): boolean {
+  return Number.isFinite(n) && n >= 0 && n <= 100;
+}
+
 function matchPressureScores(matches: MatchHistoryRecord[]): number[] {
-  return matches.map((m) => m.pressureControl).filter((n) => typeof n === 'number' && n > 0);
+  return matches.map((m) => m.pressureControl).filter(validScore);
 }
 
 function matchReadingScores(matches: MatchHistoryRecord[]): number[] {
-  return matches.map((m) => m.readingAbility).filter((n) => typeof n === 'number' && n > 0);
+  return matches.map((m) => m.readingAbility).filter(validScore);
 }
 
 function matchConsistencyScores(matches: MatchHistoryRecord[]): number[] {
-  return matches.map((m) => m.consistency).filter((n) => typeof n === 'number' && n > 0);
+  return matches.map((m) => m.consistency).filter(validScore);
 }
 
 function positionSkillScores(
@@ -125,8 +129,8 @@ export function calculateHandballIq(
     ? events.filter((event) => event.position === position || (!event.position && primaryPosition === position))
     : events;
 
-  const sessionScores = scopedSessions.map((s) => s.decisionScore).filter((n) => n > 0);
-  const matchScores = scopedMatches.map((m) => m.decisionScore).filter((n) => n > 0);
+  const sessionScores = scopedSessions.map((s) => s.decisionScore).filter(validScore);
+  const matchScores = scopedMatches.map((m) => m.decisionScore).filter(validScore);
   const decisionValues = [...sessionScores, ...matchScores];
 
   const attackValues = eventAccuracy(

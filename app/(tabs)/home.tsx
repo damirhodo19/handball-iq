@@ -60,6 +60,7 @@ import { fetchTeamNotificationCounts } from '@/lib/team-platform/notifications';
 import { useActivePlayerPosition } from '@/hooks/useActivePlayerPosition';
 import { ActivePositionSelector } from '@/components/ActivePositionSelector';
 import { resolveGreetingName } from '@/lib/home-greeting';
+import { usePlayerIq } from '@/hooks/usePlayerIq';
 
 function getGreetingKey(): string {
   const hour = new Date().getHours();
@@ -96,6 +97,7 @@ export default function HomeScreen() {
   const { themeVersion } = useTheme();
   const { user, profile: authProfile, loading: authLoading } = useAuth();
   const { isDevAuthenticated, testUser } = useDevAuth();
+  const { iq: playerIq, refresh: refreshPlayerIq } = usePlayerIq();
   const [refreshing, setRefreshing] = useState(false);
   const [profileReady, setProfileReady] = useState(false);
   const [streak, setStreak] = useState<StreakData | null>(null);
@@ -160,8 +162,9 @@ export default function HomeScreen() {
     setRefreshing(true);
     loadData();
     refreshDev();
+    await refreshPlayerIq();
     setRefreshing(false);
-  }, [loadData, refreshDev]);
+  }, [loadData, refreshDev, refreshPlayerIq]);
   const styles = useMemo(() => createStyles(), [themeVersion]);
 
   const safeProfile = localProfile ?? migrateLocalProfileToV2();
@@ -185,11 +188,9 @@ export default function HomeScreen() {
     [effectiveProfile, activeMode, localSessions, matches],
   );
 
-  const iqScore = resolved.iq.overall;
+  const iqScore = playerIq.overall;
   const positionIq = resolved.iq.positionIq.score;
-  const score = iqScore ?? (isDevAuthenticated
-    ? (testUser?.handball_iq_score ?? (stats.decisionScore || 0))
-    : (authProfile?.handball_iq_score ?? (stats.decisionScore || 0)));
+  const score = iqScore ?? 0;
 
   const greetingName = resolveGreetingName(
     isDevAuthenticated ? [testUser?.name] : [authProfile?.display_name, safeProfile?.name],
@@ -389,7 +390,7 @@ export default function HomeScreen() {
               <View style={styles.heroRow}>
                 <ProgressRing progress={Math.min(score, 100) / 100} size={118} strokeWidth={10}>
                   <View style={styles.ringInner}>
-                    <Text style={styles.ringValue}>{iqScore == null && !score ? '—' : score}</Text>
+                    <Text style={styles.ringValue}>{iqScore == null ? '—' : iqScore}</Text>
                     <Text style={styles.ringLabel}>{t('home.overallIq').toUpperCase()}</Text>
                   </View>
                 </ProgressRing>

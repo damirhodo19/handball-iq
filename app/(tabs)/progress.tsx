@@ -19,6 +19,7 @@ import { AchievementDetail } from '@/components/AchievementDetail';
 import { useSyncedProfile } from '@/hooks/useSyncedProfile';
 import { useActivePlayerPosition } from '@/hooks/useActivePlayerPosition';
 import { ActivePositionSelector } from '@/components/ActivePositionSelector';
+import { usePlayerIq } from '@/hooks/usePlayerIq';
 
 const SCREEN_WIDTH = Dimensions.get('window').width;
 const CHART_WIDTH = SCREEN_WIDTH - Spacing.lg * 2 - 40;
@@ -26,6 +27,7 @@ const CHART_HEIGHT = 160;
 
 export default function ProgressScreen() {
   const { t, lang } = useTranslation();
+  const { iq: playerIq, refresh: refreshPlayerIq } = usePlayerIq();
   const [metrics, setMetrics] = useState<MetricHistory[]>([]);
   const [sessions, setSessions] = useState<SessionRecord[]>([]);
   const [refreshing, setRefreshing] = useState(false);
@@ -40,8 +42,9 @@ export default function ProgressScreen() {
   const onRefresh = useCallback(async () => {
     setRefreshing(true);
     await load();
+    await refreshPlayerIq();
     setRefreshing(false);
-  }, [load]);
+  }, [load, refreshPlayerIq]);
 
   const profile = useSyncedProfile();
   const { position, positions, selectPosition } = useActivePlayerPosition(profile);
@@ -138,7 +141,7 @@ export default function ProgressScreen() {
         <SectionLabel label={t('home.overallIq')} />
         <Animated.View entering={FadeInDown.delay(80).duration(500)}>
           <View style={styles.statsRow}>
-            <StatCard value={resolved.iq.overall == null ? '—' : `${resolved.iq.overall}`} label={t('home.overallIq')} />
+            <StatCard value={playerIq.overall == null ? '—' : `${playerIq.overall}`} label={t('home.overallIq')} />
             <StatCard value={resolved.iq.positionIq.score == null ? '—' : `${resolved.iq.positionIq.score}`} label={t('home.positionIq')} />
             <StatCard value={stats.improvementTrend >= 0 ? `+${stats.improvementTrend}` : `${stats.improvementTrend}`} label={t('sprint5.recentImprovement')} />
           </View>

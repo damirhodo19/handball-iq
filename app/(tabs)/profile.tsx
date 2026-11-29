@@ -18,8 +18,8 @@ import { useAuth } from '@/context/AuthContext';
 import { useTheme } from '@/context/ThemeContext';
 import { useSignOut } from '@/hooks/useSignOut';
 import {
-  loadProfile, saveProfile, loadSessions, loadStreak, loadMatchHistory,
-  UserProfile, SessionRecord, StreakData,
+  loadProfile, saveProfile, loadStreak, loadMatchHistory,
+  UserProfile, StreakData,
 } from '@/lib/storage';
 import { migrateLocalProfileToV2 } from '@/lib/platform/migrate-profile';
 import {
@@ -46,10 +46,10 @@ import {
 } from '@/lib/platform/types';
 import { ALL_POSITIONS, DominantHand } from '@/lib/positions';
 import { computePlayerStats } from '@/lib/player-stats';
-import { calculatePlayerIq, PLAYER_IQ_MIN_ANSWERS } from '@/lib/player-iq';
+import { PLAYER_IQ_MIN_ANSWERS } from '@/lib/player-iq';
+import { usePlayerIq } from '@/hooks/usePlayerIq';
 import { EmptyState } from '@/components/EmptyState';
 import { LoadingState } from '@/components/LoadingState';
-import { fetchSessionResults, sessionResultToRecord } from '@/services/sessionService';
 import { useTranslation } from '@/hooks/useTranslation';
 import { localeTagForLanguage } from '@/lib/locale';
 import { translateStoredActivityTitle, translatePosition, translateHand } from '@/lib/translations';
@@ -166,7 +166,7 @@ export default function ProfileScreen() {
   const { user, profile: cloudProfile, refreshProfile } = useAuth();
   const { activeMode, canSwitch, setMode, isCoachMode } = useMode();
   const [profile, setProfile] = useState<UserProfile | null>(null);
-  const [sessions, setSessions] = useState<SessionRecord[]>([]);
+  const { sessions, iq: playerIq, loading: iqLoading } = usePlayerIq();
   const [streak, setStreak] = useState<StreakData | null>(null);
   const [matches, setMatches] = useState<ReturnType<typeof loadMatchHistory>>([]);
   const [loading, setLoading] = useState(true);
@@ -184,12 +184,6 @@ export default function ProfileScreen() {
     setProfile(migrated);
     setStreak(loadStreak());
     setMatches(loadMatchHistory());
-    if (user) {
-      const remote = await fetchSessionResults();
-      setSessions(remote.map(sessionResultToRecord));
-    } else {
-      setSessions(loadSessions());
-    }
     setLoading(false);
   }, [user]);
 
@@ -291,7 +285,6 @@ export default function ProfileScreen() {
   const unlockedCount = achievements.filter((a) => a.unlocked).length;
   const showCoachFields = isCoachRole(profile?.role);
   const showPlayerFields = isPlayerRole(profile?.role);
-  const playerIq = calculatePlayerIq(sessions);
 
   const langLabel =
     lang === 'hr' ? t('settings.languageHr')
@@ -299,7 +292,7 @@ export default function ProfileScreen() {
         : t('settings.languageEn');
   const themeLabel = t(THEME_LABEL_KEYS[preference] ?? 'settings.themeLight');
 
-  if (loading) {
+  if (loading || iqLoading) {
     return (
       <ScreenBackground>
         <LoadingState message={t('common.loading')} accessibilityLabel={t('common.loading')} />

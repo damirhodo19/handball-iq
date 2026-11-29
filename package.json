@@ -106,6 +106,7 @@
     "test:pivot-context-copy": "node scripts/test-pivot-copy-revisions.mjs",
     "test:coach-context-copy": "node scripts/test-coach-copy-revisions.mjs",
     "test:player-ui-copy": "node scripts/test-player-ui-copy.mjs",
+    "test:player-iq": "node scripts/test-player-iq.mjs && node scripts/test-shared-player-iq.mjs",
     "test:localization": "node scripts/test-localization.mjs && node scripts/test-localization-render.mjs"
   },
   "dependencies": {
