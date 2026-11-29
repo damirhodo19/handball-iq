@@ -1816,7 +1816,7 @@ export const hr: TranslationDict = {
   'team.noClubs': 'Još nema klubova. Stvorite prvi klub pri prijavi trenera.',
   'team.category': 'Kategorija momčade',
   'team.nameRequired': "Naziv momčadi je obvezan",
-  'team.roster': "Popisi igrača",
+  'team.roster': 'Broj igrača',
   'team.attendance': 'Prisutnost',
   'team.attendanceManager': 'Igrači i dolasci',
   'team.attendanceManagerSub': 'Sastavite popis igrača i evidentirajte dolaske na trening',

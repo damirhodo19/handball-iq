@@ -1834,7 +1834,7 @@ export const en: TranslationDict = {
   'team.noClubs': 'No clubs yet. Create your first club from the coach login.',
   'team.category': 'Team Category',
   'team.nameRequired': 'Team name is required',
-  'team.roster': 'Roster',
+  'team.roster': 'Player count',
   'team.attendance': 'Attendance',
   'team.attendanceManager': 'Roster & Attendance',
   'team.attendanceManagerSub': 'Build your player list and record training attendance',

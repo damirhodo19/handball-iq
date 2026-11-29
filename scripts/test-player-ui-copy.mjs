@@ -7,6 +7,9 @@ const { translateSkill, translateDay } = r.load('@/lib/translations');
 const { resolveContent } = r.load('@/lib/platform/content-resolver');
 const { DEFAULT_SESSION_LENGTH } = r.load('@/lib/development/session-config');
 const { resolveGreetingName } = r.load('@/lib/home-greeting');
+for (const [lang, label] of [['hr', 'Broj igrača'], ['en', 'Player count'], ['de', 'Spieleranzahl']]) {
+  assert.equal(createTranslator(lang)('team.roster'), label, `${lang}: label must describe a player count, not multiple rosters`);
+}
 for (const [lang, coach, player] of [['hr', 'treneru', 'igraču'], ['en', 'Coach', 'Player'], ['de', 'Trainer', 'Spieler']]) {
   const t = createTranslator(lang);
   for (const mode of [true, false]) {

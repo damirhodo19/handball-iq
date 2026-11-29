@@ -1816,7 +1816,7 @@ export const de: TranslationDict = {
   'team.noClubs': 'Noch keine Vereine. Erstelle deinen ersten Verein über die Trainer-Anmeldung.',
   'team.category': 'Mannschaftskategorie',
   'team.nameRequired': 'Mannschaftsname ist erforderlich',
-  'team.roster': 'Kader',
+  'team.roster': 'Spieleranzahl',
   'team.attendance': 'Anwesenheit',
   'team.attendanceManager': 'Kader & Anwesenheit',
   'team.attendanceManagerSub': 'Spielerliste erstellen und Trainingsanwesenheit erfassen',
