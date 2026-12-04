@@ -96,8 +96,6 @@ export default function ProgressScreen() {
   const skillRows = mod
     ? mod.positionSkills.map((id) => ({
         id,
-        accuracy: stats.bySkill?.[id]?.accuracy ?? null,
-        total: stats.bySkill?.[id]?.total ?? 0,
         iqScore: resolved.iq.positionSkills.find((s) => s.id === id)?.score ?? null,
       }))
     : [];
@@ -142,7 +140,7 @@ export default function ProgressScreen() {
         <Animated.View entering={FadeInDown.delay(80).duration(500)}>
           <View style={styles.statsRow}>
             <StatCard value={playerIq.overall == null ? '—' : `${playerIq.overall}`} label={t('home.overallIq')} />
-            <StatCard value={resolved.iq.positionIq.score == null ? '—' : `${resolved.iq.positionIq.score}`} label={t('home.positionIq')} />
+            <StatCard value={resolved.iq.positionIq.score == null ? t('iq.insufficientData') : `${resolved.iq.positionIq.score}`} label={t('home.positionIq')} />
             <StatCard value={stats.improvementTrend >= 0 ? `+${stats.improvementTrend}` : `${stats.improvementTrend}`} label={t('sprint5.recentImprovement')} />
           </View>
         </Animated.View>
@@ -157,13 +155,13 @@ export default function ProgressScreen() {
                   <View key={row.id} style={styles.catRow}>
                     <Text style={styles.catName} numberOfLines={1}>{t(`iq.skill.${row.id}`)}</Text>
                     <Text style={styles.catAcc}>
-                      {row.iqScore != null ? row.iqScore : row.accuracy != null ? `${row.accuracy}%` : '—'}
+                      {row.iqScore != null ? row.iqScore : t('iq.insufficientData')}
                     </Text>
-                    <ProgressBar
-                      progress={(row.iqScore ?? row.accuracy ?? 0) / 100}
+                    {row.iqScore != null && <ProgressBar
+                      progress={row.iqScore / 100}
                       height={4}
                       color={Colors.gold}
-                    />
+                    />}
                   </View>
                 ))}
               </Card>
@@ -405,7 +403,7 @@ function ChartSection({ title, subtitle, icon, children }: { title: string; subt
 function StatCard({ value, label }: { value: string; label: string }) {
   return (
     <Card variant="gradient" shadow="float" style={styles.statCard}>
-      <Text style={styles.statValue}>{value}</Text>
+      <Text style={[styles.statValue, value.length > 8 && { fontSize: 13 }]}>{value}</Text>
       <Text style={styles.statLabel}>{label}</Text>
     </Card>
   );

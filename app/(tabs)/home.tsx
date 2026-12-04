@@ -398,7 +398,7 @@ export default function HomeScreen() {
                   <View style={styles.metaRow}>
                     <Brain size={16} color={Colors.gold} />
                     <Text style={styles.metaText}>
-                      {t('home.positionIq')}: {positionIq == null ? '—' : positionIq}
+                      {t('home.positionIq')}: {positionIq == null ? t('iq.insufficientData') : positionIq}
                     </Text>
                   </View>
                   <View style={styles.metaRow}>

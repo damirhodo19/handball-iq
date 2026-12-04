@@ -22,9 +22,28 @@ assert.equal((await loadPlayerIqSessions('user-a')).length, 1, 'Do not merge clo
 
 const base = createRuntime();
 const { calculateHandballIq } = base.load('@/lib/platform/handball-iq');
+const { calculatePositionIq } = base.load('@/lib/platform/handball-iq');
+const event = (id, correct = false, position = 'Right Wing') => ({ id, position, isCorrect: correct, category: 'unknown', scenarioType: 'unknown', formation: 'unknown' });
+const one = calculateHandballIq('Right Wing', [], [], [event('one')]);
+assert.equal(one.positionIq.score, null);
+assert.equal(one.positionIq.sampleCount, 1);
+assert.ok(one.positionSkills.every(s => s.score === null && s.sampleCount === 0));
+const five = Array.from({ length: 5 }, (_, i) => event(String(i), i < 3));
+assert.equal(calculatePositionIq('Right Wing', five).score, 60);
+assert.equal(calculatePositionIq('Right Wing', five.slice(0, 4)).score, null);
+assert.equal(calculatePositionIq('Right Wing', [...five, ...five]).sampleCount, 5);
+assert.equal(calculatePositionIq('Right Wing', [...five, ...five]).score, 60);
+assert.equal(calculatePositionIq('Right Wing', [...five, event('0', false)]).score, null);
+assert.equal(calculatePositionIq('Left Wing', five).score, null);
+assert.equal(calculatePositionIq('Right Wing', [event('missing', true, ''), event('', true), { ...event('invalid'), isCorrect: 'false' }]).sampleCount, 0);
+assert.equal(calculatePositionIq('Right Wing', five.map(e => ({ ...e, isCorrect: false }))).score, 0);
+assert.ok(calculateHandballIq('Right Wing', [], [], five.map(e => ({ ...e, category: 'shot angle goalkeeper', formation: '6:0 defence' }))).positionSkills.every(s => s.score === null));
+for (const lang of ['hr', 'en', 'de']) {
+  assert.notEqual(base.load('@/lib/locale-text').createTranslator(lang)('iq.insufficientData'), 'iq.insufficientData');
+}
 const report = calculateHandballIq('Right Wing', [{ position: 'Right Wing', decisionScore: 0 }, { position: 'Right Wing', decisionScore: 100 }], [], []);
 assert.equal(report.decisionMaking.score, 50);
-assert.equal(report.positionIq.score, 50);
+assert.equal(report.positionIq.score, null, 'Session summaries are not individual positional answers');
 const match = calculateHandballIq(null, [], [{ decisionScore: 0, pressureControl: 0, readingAbility: 0, consistency: 0 }], []);
 for (const key of ['decisionMaking', 'gameReading', 'mentalIq', 'pressureDecisions']) assert.equal(match[key].score, 0);
 assert.equal(calculateHandballIq(null, [{ decisionScore: NaN }, { decisionScore: -1 }, { decisionScore: 101 }], [], []).decisionMaking.score, null);

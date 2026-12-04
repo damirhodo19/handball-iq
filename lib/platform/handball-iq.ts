@@ -3,6 +3,7 @@ import { loadDevelopmentState } from '@/lib/development/storage';
 import type { DecisionEvent } from '@/lib/development/types';
 import type { HandballPosition } from '@/lib/positions';
 import { getPositionModule, isHandballPosition } from '@/lib/platform/position-modules';
+import { PLAYER_IQ_MIN_ANSWERS } from '@/lib/player-iq';
 
 export interface SkillScore {
   id: string;
@@ -73,25 +74,32 @@ function matchConsistencyScores(matches: MatchHistoryRecord[]): number[] {
 
 function positionSkillScores(
   position: HandballPosition,
-  events: DecisionEvent[],
 ): SkillScore[] {
   const mod = getPositionModule(position);
   if (!mod) return [];
 
-  return mod.positionSkills.map((skillId) => {
-    const keywords = mod.skillKeywords[skillId] ?? [skillId];
-    const values = eventAccuracy(events, (e) => {
-      if (e.position && e.position !== position) return false;
-      const hay = `${e.category} ${e.scenarioType} ${e.formation ?? ''}`.toLowerCase();
-      return keywords.some((k) => hay.includes(k.toLowerCase()));
-    });
-    // Fallback: position-filtered events if keyword match empty but we have position data
-    if (values.length === 0) {
-      const posValues = eventAccuracy(events, (e) => e.position === position);
-      return skill(skillId, posValues.slice(0, Math.min(posValues.length, 20)));
+  // Legacy events contain heuristic category/formation labels, not verified
+  // position-skill attribution. Never manufacture skill scores from those labels.
+  return mod.positionSkills.map((skillId) => skill(skillId, []));
+}
+
+export function calculatePositionIq(position: HandballPosition | null, events: DecisionEvent[]): SkillScore {
+  if (!position) return skill('positionIq', []);
+  const unique = new Map<string, DecisionEvent>();
+  const conflicting = new Set<string>();
+  for (const event of events) {
+    if (!event.id?.trim() || typeof event.isCorrect !== 'boolean') continue;
+    const previous = unique.get(event.id);
+    if (previous && (previous.position !== event.position || previous.isCorrect !== event.isCorrect)) {
+      conflicting.add(event.id);
     }
-    return skill(skillId, values);
-  });
+    unique.set(event.id, event);
+  }
+  const values = [...unique.values()]
+    .filter(event => !conflicting.has(event.id) && event.position === position)
+    .map(event => event.isCorrect ? 100 : 0);
+  const result = skill('positionIq', values);
+  return { ...result, score: result.sampleCount >= PLAYER_IQ_MIN_ANSWERS ? result.score : null };
 }
 
 function weightedOverall(parts: { score: number | null; weight: number; samples: number }[]): {
@@ -172,13 +180,7 @@ export function calculateHandballIq(
     ...eventAccuracy(scopedEvents, (e) => e.difficulty === 'Expert' || e.difficulty === 'Advanced' || /pressure|final|critical/i.test(e.scenarioType)),
   ];
 
-  const posSkills = position ? positionSkillScores(position, scopedEvents) : [];
-  const posSkillValues = posSkills.map((s) => s.score).filter((n): n is number => n != null);
-  // Position IQ also blends position-scoped event accuracy
-  const positionEventValues = position
-    ? eventAccuracy(scopedEvents, (e) => e.position === position)
-    : [];
-  const positionIqValues = [...posSkillValues, ...positionEventValues, ...sessionScores.slice(0, 5)];
+  const posSkills = position ? positionSkillScores(position) : [];
 
   const decisionMaking = skill('decisionMaking', decisionValues);
   const attackIq = skill('attackIq', attackValues);
@@ -186,7 +188,8 @@ export function calculateHandballIq(
   const gameReading = skill('gameReading', readingValues);
   const mentalIq = skill('mentalIq', mentalValues);
   const pressureDecisions = skill('pressureDecisions', pressureValues);
-  const positionIq = skill('positionIq', positionIqValues);
+  // Count each recorded answer once, never blend it with derived skill/session averages.
+  const positionIq = calculatePositionIq(position, events);
 
   const { overall, sampleCount } = weightedOverall([
     { score: decisionMaking.score, weight: WEIGHTS.decisionMaking, samples: decisionMaking.sampleCount },
